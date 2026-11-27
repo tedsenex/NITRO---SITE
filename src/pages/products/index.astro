@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import { PRODUCTS } from '../../data/products';
+import Img from '../../components/Img.astro';
+import { AREAS } from '../../data/areas';
+import { fmt } from '../../data/site';
+---
+<Base title="全部產品：依車子部位找" description="NITRO 曬車男孩全部產品，依玻璃、內裝、塑料、輪胎輪圈、外觀漆面分類，每支都寫清楚怎麼用、適用哪裡。"
+  crumbs={[{ name: '首頁', path: '/' }, { name: '全部產品', path: '/products/' }]}>
+  <main class="wrap">
+    <h1>全部產品</h1>
+    <section class="answer"><span class="label">怎麼挑</span><p>先找你要處理的部位，每個部位都是「清」一支、「護」一支。不想挑的話，直接看懶人組合。</p></section>
+    {AREAS.map((a) => (
+      <>
+        <h2>{a.name}</h2>
+        <div class="grid">
+          {PRODUCTS.filter((p) => p.areas[0] === a.key).map((p) => (
+            <a class="card card-img" href={`/products/${p.slug}/`}>
+              <Img base={`products/${p.slug}`} alt={p.name} label={p.code} ratio="square" />
+              <span class="code">{p.code}</span>
+              <span class="t">{p.name}</span>
+              <span class="d">{p.short}｜{fmt(p.price)}</span>
+            </a>
+          ))}
+        </div>
+      </>
+    ))}
+  </main>
+</Base>

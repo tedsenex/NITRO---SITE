@@ -1,0 +1,26 @@
+---
+// 單品導購卡：文章只需要一支產品時用（例：柏油清潔 → #4）
+import { productByCode } from '../data/products';
+import Img from './Img.astro';
+import { SITE, withUtm, fmt } from '../data/site';
+
+interface Props { code: string; campaign: string; content: string; eyebrow?: string }
+const { code, campaign, content, eyebrow = '最快的做法' } = Astro.props;
+const p = productByCode(code);
+const href = withUtm(p.shopUrl, campaign, content);
+---
+<aside class="kit" aria-label={p.name}>
+  <span class="eyebrow">{eyebrow}</span>
+  <div class="kit-media kit-media-sq"><Img base={`products/${p.slug}`} alt={p.name} label={p.code} ratio="square" /></div>
+  <h3><span class="code">{p.code}</span> {p.name}</h3>
+  <p>{p.short}。</p>
+  <div class="price-row">
+    <span class="price">{fmt(p.price)}</span>
+    {p.gift && <span class="price-note">附贈：{p.gift}</span>}
+  </div>
+  <div class="btn-row" style="margin-top:12px">
+    <a class="btn" href={href} data-cta={content} rel="noopener">看 {p.code} {p.name.replace(/^進擊#\w+\s*/, '').split(' ')[0]}</a>
+    <span class="code-tip">第一次買輸入 <b>{SITE.newCustomerCode}</b> 有新客優惠</span>
+  </div>
+  <p class="note" style="margin:10px 0 0"><a href={`/products/${p.slug}/`}>看完整用法與注意事項</a></p>
+</aside>

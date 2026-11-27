@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import { AREAS } from '../data/areas';
+---
+<Base title="找不到這一頁" description="這一頁不存在，從分區重新找你的問題。">
+  <main class="wrap">
+    <h1>這一頁不見了</h1>
+    <p>可能是網址打錯，或文章搬家了。從這裡重新找：</p>
+    <ul class="list-links">
+      {AREAS.map((a) => <li><a href={`/${a.key}/`}>{a.headline}</a></li>)}
+    </ul>
+  </main>
+</Base>

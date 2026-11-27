@@ -1,0 +1,141 @@
+---
+import '../styles/global.css';
+import { SITE, withUtm } from '../data/site';
+import { AREAS } from '../data/areas';
+import { organization, website, breadcrumbs, graph } from '../data/schema';
+
+interface Props {
+  title: string;
+  description: string;
+  schema?: object[];
+  crumbs?: { name: string; path: string }[];
+  sticky?: { href: string; label: string; campaign: string; content: string };
+  ogType?: 'website' | 'article';
+  image?: string | null;
+}
+
+const { title, description, schema = [], crumbs, sticky, ogType = 'website', image } = Astro.props;
+const ogImage = image ? new URL(image, Astro.site).toString() : null;
+const canonical = new URL(Astro.url.pathname, Astro.site).toString();
+const fullTitle = Astro.url.pathname === '/' ? `${SITE.name}｜${SITE.tagline}` : `${title}｜${SITE.name}`;
+const ld = graph(organization(Astro.site), website(Astro.site), ...(crumbs ? [breadcrumbs(Astro.site, crumbs)] : []), ...schema);
+const current = Astro.url.pathname.split('/')[1];
+
+// 追蹤碼：建置時用環境變數帶入，沒設就不載入
+const GA4 = import.meta.env.PUBLIC_GA4_ID;
+const PIXEL = import.meta.env.PUBLIC_META_PIXEL_ID;
+const stickyHref = sticky ? withUtm(sticky.href, sticky.campaign, `${sticky.content}_sticky`) : withUtm(SITE.links.shop, 'site', 'sticky');
+const lineHref = withUtm(SITE.links.line, sticky?.campaign ?? 'site', `${sticky?.content ?? 'site'}_line`);
+---
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:locale" content="zh_TW" />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+    {GA4 && (
+      <>
+        <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA4}`}></script>
+        <script is:inline define:vars={{ GA4 }}>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', GA4);
+        </script>
+      </>
+    )}
+    {PIXEL && (
+      <script is:inline define:vars={{ PIXEL }}>
+        !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', PIXEL); fbq('track', 'PageView');
+      </script>
+    )}
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap-wide bar">
+        <a class="logo" href="/"><b>NITRO</b> 曬車男孩<span>保養問題解答</span></a>
+        <nav class="nav" aria-label="分區">
+          {AREAS.map((a) => (
+            <a href={`/${a.key}/`} aria-current={current === a.key ? 'page' : undefined}>{a.name}</a>
+          ))}
+          <a href="/kits/" aria-current={current === 'kits' ? 'page' : undefined}>懶人組合</a>
+          <a class="shop" href={withUtm(SITE.links.shop, 'site', 'header')} data-cta="header">購物站</a>
+        </nav>
+      </div>
+    </header>
+    <nav class="area-tabs" aria-label="分區（手機）">
+      <div class="row">
+        {AREAS.map((a) => (
+          <a href={`/${a.key}/`} aria-current={current === a.key ? 'page' : undefined}>{a.name}</a>
+        ))}
+        <a href="/kits/" aria-current={current === 'kits' ? 'page' : undefined}>懶人組合</a>
+      </div>
+    </nav>
+
+    {crumbs && (
+      <nav class="crumbs wrap" aria-label="麵包屑">
+        <ol>
+          {crumbs.map((c, i) => (
+            <li>{i < crumbs.length - 1 ? <a href={c.path}>{c.name}</a> : <span aria-current="page">{c.name}</span>}</li>
+          ))}
+        </ol>
+      </nav>
+    )}
+
+    <slot />
+
+    <footer class="site-footer">
+      <div class="wrap-wide cols">
+        <div>
+          <strong>NITRO 曬車男孩</strong>
+          <p style="margin:6px 0 0;max-width:320px">台灣製造的車用保養品牌。你儘管懶，剩下交給我們。</p>
+          <p style="margin:6px 0 0">{SITE.company}｜<a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+        </div>
+        <div>
+          <strong>問題分區</strong>
+          <ul>{AREAS.map((a) => <li><a href={`/${a.key}/`}>{a.name}</a></li>)}</ul>
+        </div>
+        <div>
+          <strong>更多</strong>
+          <ul>
+            <li><a href="/kits/">懶人組合</a></li>
+            <li><a href="/products/">全部產品</a></li>
+            <li><a href="/about/">關於我們</a></li>
+            <li><a href={withUtm(SITE.links.shop, 'site', 'footer')}>購物站</a></li>
+            <li><a href={SITE.links.instagram} rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <div class="sticky-cta">
+      <a class="buy" href={stickyHref} data-cta="sticky">{sticky?.label ?? '逛購物站'}</a>
+      <a class="ask" href={lineHref} data-cta="line">LINE 問老闆</a>
+    </div>
+
+    <script is:inline>
+      // 導購點擊事件：GA4 與 Meta Pixel 都記
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[data-cta]');
+        if (!a) return;
+        var pos = a.getAttribute('data-cta');
+        if (window.gtag) gtag('event', 'cta_click', { position: pos, link_url: a.href, page_path: location.pathname });
+        if (window.fbq) fbq('trackCustom', 'CtaClick', { position: pos, page: location.pathname });
+      });
+    </script>
+  </body>
+</html>

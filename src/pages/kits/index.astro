@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import { KITS } from '../../data/kits';
+import Img from '../../components/Img.astro';
+import { fmt } from '../../data/site';
+---
+<Base title="懶人組合：照情境挑，不用自己配" description="不想研究要買哪幾瓶？依你遇到的情境挑一組，裡面已經照先清、再護的順序配好。"
+  crumbs={[{ name: '首頁', path: '/' }, { name: '懶人組合', path: '/kits/' }]}>
+  <main class="wrap">
+    <h1>懶人組合</h1>
+    <section class="answer"><span class="label">怎麼挑</span><p>找到最像你現在狀況的那一句，點進去就是配好的組合。每一組都照「先清、再護」排好順序，照著用就好。</p></section>
+    <div class="grid" style="margin-top:24px">
+      {KITS.map((k) => (
+        <a class="card card-img" href={`/kits/${k.slug}/`}>
+          <Img base={`kits/${k.slug}`} alt={k.name} label={k.name} />
+          <span class="code">{fmt(k.price)}</span>
+          <span class="t">{k.situation}</span>
+          <span class="d">{k.name}｜{k.items.join(' + ')}</span>
+        </a>
+      ))}
+    </div>
+  </main>
+</Base>

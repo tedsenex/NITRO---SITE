@@ -1,0 +1,841 @@
+﻿分區,slug,文章,檔案位置,拍什麼,狀態
+分區,glass,玻璃,public/images/areas/glass.jpg,分區主圖（橫式 16:9，首頁卡片與分區頁頂部）,已放品牌現有素材（可換實拍）
+分區,interior,內裝,public/images/areas/interior.jpg,分區主圖（橫式 16:9，首頁卡片與分區頁頂部）,已放品牌現有素材（可換實拍）
+分區,trim,塑料飾條,public/images/areas/trim.jpg,分區主圖（橫式 16:9，首頁卡片與分區頁頂部）,已放品牌現有素材（可換實拍）
+分區,wheels,輪胎輪圈,public/images/areas/wheels.jpg,分區主圖（橫式 16:9，首頁卡片與分區頁頂部）,已放品牌現有素材（可換實拍）
+分區,paint,外觀漆面,public/images/areas/paint.jpg,分區主圖（橫式 16:9，首頁卡片與分區頁頂部）,已放品牌現有素材（可換實拍）
+組合,clear-glass,玻璃清晰組合,public/images/kits/clear-glass.jpg,組合全家福（橫式，組合內產品排在一起）,已放品牌現有素材（可換實拍）
+組合,rainy-day,雨天專業防護組合,public/images/kits/rainy-day.jpg,組合全家福（橫式，組合內產品排在一起）,已放品牌現有素材（可換實拍）
+組合,interior-care,內裝必備組,public/images/kits/interior-care.jpg,組合全家福（橫式，組合內產品排在一起）,已放品牌現有素材（可換實拍）
+組合,plastic-restore,塑膠白化還原劑 買一送一,public/images/kits/plastic-restore.jpg,組合全家福（橫式，組合內產品排在一起）,已放品牌現有素材（可換實拍）
+組合,tire-shine,快乾輪胎鍍膜 2 瓶入,public/images/kits/tire-shine.jpg,組合全家福（橫式，組合內產品排在一起）,已放品牌現有素材（可換實拍）
+組合,wheel-basic,輪圈必備組,public/images/kits/wheel-basic.jpg,組合全家福（橫式，組合內產品排在一起）,已放品牌現有素材（可換實拍）
+組合,lazy-kit,懶人組,public/images/kits/lazy-kit.jpg,組合全家福（橫式，組合內產品排在一起）,已放品牌現有素材（可換實拍）
+組合,alpha-kit,極致組,public/images/kits/alpha-kit.jpg,組合全家福（橫式，組合內產品排在一起）,已放品牌現有素材（可換實拍）
+組合,full-clean,全面清潔組,public/images/kits/full-clean.jpg,組合全家福（橫式，組合內產品排在一起）,已放品牌現有素材（可換實拍）
+組合,wax-duo,喚新美容蠟 2 入,public/images/kits/wax-duo.jpg,組合全家福（橫式，組合內產品排在一起）,已放品牌現有素材（可換實拍）
+產品,glass-oil-film-remover,進擊#99 強效玻璃去油膜粉,public/images/products/glass-oil-film-remover.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+產品,glass-cleaner,進擊#6 超高效玻璃清潔劑,public/images/products/glass-cleaner.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+產品,apostle,Apostle 使徒 強力撥水鍍膜 QD 噴霧,public/images/products/apostle.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+產品,assassin,ASSASSIN 刺客 瞬速玻璃鍍膜,public/images/products/assassin.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+產品,interior-cleaner,進擊#3 內裝清潔劑,public/images/products/interior-cleaner.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+產品,hermit,Hermit 隱者 內裝皮革萬用鍍膜,public/images/products/hermit.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+產品,plastic-restorer,進擊#8 塑膠白化還原劑,public/images/products/plastic-restorer.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+產品,tire-coating,進擊#1 快乾輪胎鍍膜,public/images/products/tire-coating.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+產品,wheel-cleaner,進擊#2 輪圈清潔劑,public/images/products/wheel-cleaner.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+產品,xenos,Xenos 異獸 煞車鐵粉去除劑,public/images/products/xenos.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+產品,tar-remover,進擊#4 強效柏油清潔劑,public/images/products/tar-remover.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+產品,all-purpose-cleaner,進擊#5 內外萬用清潔劑,public/images/products/all-purpose-cleaner.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+產品,cleaner-wax,進擊#7 喚新美容蠟,public/images/products/cleaner-wax.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+產品,the-one,THE ONE 陶瓷噴蠟 QD 噴霧,public/images/products/the-one.jpg,產品去背或白底圖（正方形，文章推薦卡與產品頁）,已放品牌現有素材（可換實拍）
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/cover.jpg,封面：擋風玻璃保養順序 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/cover.jpg,封面：玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/cover.jpg,封面：車窗內側霧霧的、越擦越花怎麼辦 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/cover.jpg,封面：擋風玻璃油膜怎麼去除 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/cover.jpg,封面：下雨天後照鏡看不清楚怎麼辦 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/cover.jpg,封面：玻璃撥水劑怎麼選 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/cover.jpg,封面：擋風玻璃上一點一點白白的水垢怎麼去除 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/cover.jpg,封面：下雨天車窗起霧怎麼辦 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/cover.jpg,封面：上完撥水或玻璃鍍膜後雨刷會跳、有聲音 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+glass,wiper-still-blurry,雨刷刷完還是一片模糊，是雨刷壞了嗎？先檢查這三件事,public/images/glass/wiper-still-blurry/cover.jpg,封面：雨刷刷完還是一片模糊，是雨刷壞了嗎 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/cover.jpg,封面：中控台一擦就有痕、霧霧的怎麼辦 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/cover.jpg,封面：布椅有汙漬、一圈一圈的水痕怎麼清 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/cover.jpg,封面：皮椅變硬、出現細紋怎麼保養 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+interior,mold-odor,車內有霉味怎麼辦？冷氣霉味與座椅發霉的原因和處理,public/images/interior/mold-odor/cover.jpg,封面：車內有霉味怎麼辦 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+interior,pet-hair,帶寵物上車後的毛和髒汙怎麼清？毛孩車內清潔法,public/images/interior/pet-hair/cover.jpg,封面：帶寵物上車後的毛和髒汙怎麼清 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+interior,spilled-drink,座椅打翻飲料怎麼辦？奶茶、咖啡灑到車上的正確處理順序,public/images/interior/spilled-drink/cover.jpg,封面：座椅打翻飲料怎麼辦 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/cover.jpg,封面：方向盤黏黏的、摸起來油油的怎麼清 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/cover.jpg,封面：麂皮、Alcantara 座椅和方向盤怎麼清 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/cover.jpg,封面：皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/cover.jpg,封面：中控螢幕都是指紋怎麼擦 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/cover.jpg,封面：鳥屎沾到車漆要多快處理 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+paint,dull-after-wash,洗完車還是霧霧的、不亮？車漆恢復光澤的三步驟,public/images/paint/dull-after-wash/cover.jpg,封面：洗完車還是霧霧的、不亮 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/cover.jpg,封面：車漆摸起來粗粗的是什麼 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/cover.jpg,封面：露天停車一直曬太陽，車漆要怎麼顧 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/cover.jpg,封面：鍍膜噴霧（QD 噴霧）怎麼用 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/cover.jpg,封面：車身貼紙、停車證殘膠怎麼去除 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/cover.jpg,封面：車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/cover.jpg,封面：洗完車有一圈一圈的水痕怎麼辦 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+paint,wax-vs-coating,打蠟還是鍍膜？懶人車主該選哪一個,public/images/paint/wax-vs-coating/cover.jpg,封面：打蠟還是鍍膜 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/cover.jpg,封面：白車下雨後一條條黑水痕（黑刁底）怎麼清 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/cover.jpg,封面：電鍍飾條霧霧的、有白點怎麼處理 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/cover.jpg,封面：保險桿、飾條白化怎麼救 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+trim,heat-gun,用熱風槍吹白化的塑料會變黑？原理、風險與比較安全的做法,public/images/trim/heat-gun/cover.jpg,封面：用熱風槍吹白化的塑料會變黑 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/cover.jpg,封面：新車黑色塑料要保養嗎 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/cover.jpg,封面：車門膠條、窗框橡膠變白、乾乾的怎麼保養 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/cover.jpg,封面：輪胎油可以擦塑料嗎 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/cover.jpg,封面：打蠟沾到黑色塑料留下白痕怎麼清 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/cover.jpg,封面：輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/cover.jpg,封面：塑料還原劑擦完又白回來 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/cover.jpg,封面：雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/cover.jpg,封面：輪圈黑黑的洗不掉 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/cover.jpg,封面：鐵粉去除劑噴了會變色是什麼 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+wheels,sidewall-cracks,輪胎側壁有細紋、龜裂，擦輪胎油有用嗎？什麼時候該換胎,public/images/wheels/sidewall-cracks/cover.jpg,封面：輪胎側壁有細紋、龜裂，擦輪胎油有用嗎 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/cover.jpg,封面：輪胎變咖啡色、泛黃怎麼辦 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/cover.jpg,封面：輪胎鍍膜多久擦一次 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/cover.jpg,封面：輪胎油會傷輪胎嗎 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/cover.jpg,封面：洗車要先洗輪圈還是車身 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/cover.jpg,封面：輪圈刷怎麼選 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+wheels,wheel-cleaning-frequency,輪圈多久洗一次？平常怎麼維持輪圈乾淨,public/images/wheels/wheel-cleaning-frequency/cover.jpg,封面：輪圈多久洗一次 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/cover.jpg,封面：鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗 的問題實況照（橫式 16:9，畫面不要出現產品；列表縮圖、社群分享也用這張）,已放 AI 生成圖
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/01.jpg,這一段的示意照——玻璃上的髒汙分成三層,已放 AI 生成圖
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/02.jpg,第一步：日常清潔 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/03.jpg,第二步：去油膜 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/04.jpg,三瓶產品依清潔、去油膜、撥水順序排列的實拍,已放 AI 生成圖
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/05.jpg,第三步：上撥水 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/06.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備的工具,已放品牌現有素材（可換實拍）
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/07.jpg,這一段的示意照——側窗、後擋、後照鏡也別忘了,已放 AI 生成圖
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/08.jpg,不同情況／材質對照照——不同用車情況的玻璃保養節奏,已放 AI 生成圖
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/09.jpg,不同狀況並排對照（輕微／中等／嚴重）——怎麼判斷現在該做哪一步？,已放 AI 生成圖
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/10.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,已放 AI 生成圖
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/11.jpg,這一段的示意照——別忘了雨刷,已放 AI 生成圖
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/12.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：雨季前的一次完整保養,已放 AI 生成圖
+glass,glass-care-order,擋風玻璃保養順序：清潔、去油膜、撥水，一次搞懂多久做一次,public/images/glass/glass-care-order/13.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/01.jpg,擋風玻璃鍍膜後殘留的彩虹紋近拍,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/02.jpg,不同狀況並排對照（輕微／中等／嚴重）——先判斷：是鍍膜殘留，還是玻璃本身？,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/03.jpg,這一段的示意照——輕微殘留：先再擦一次,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/04.jpg,步驟 1：停在陰涼處，把玻璃沖濕 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/05.jpg,步驟 2：用去油膜粉擦掉舊鍍膜 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/06.jpg,步驟 3：沖乾淨、徹底擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/07.jpg,步驟 4：重新鍍膜 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/08.jpg,這一段的示意照——重新鍍膜不失敗的 5 個重點,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/09.jpg,容易出問題的位置標示（全車或局部標註）——不同玻璃位置的施工難度,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/10.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/11.jpg,這一段的示意照——鍍膜後的日常維護,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/12.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：鍍完隔天才發現彩虹紋,已放 AI 生成圖
+glass,coating-haze,玻璃鍍膜後出現白霧、彩虹紋、油影怎麼處理？,public/images/glass/coating-haze/13.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/01.jpg,問題實況近拍——內側玻璃為什麼會霧？,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/02.jpg,逆光下擋風玻璃內側擦痕的畫面,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/04.jpg,步驟 1：先把擋風玻璃前的東西清開 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/05.jpg,步驟 2：清潔劑噴在布上 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/06.jpg,步驟 3：第一條布橫向擦 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/07.jpg,步驟 4：第二條乾布直向收乾 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/08.jpg,步驟 5：換到副駕駛座做另一半 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/09.jpg,步驟 6：逆光檢查 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/10.jpg,這一段的示意照——側窗、後擋、後照鏡也一起擦,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/11.jpg,不同情況／材質對照照——內側玻璃乾淨，比較不容易起霧,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/12.jpg,問題實況近拍——內側玻璃的髒汙從哪裡來？,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/13.jpg,不同情況／材質對照照——不同狀況的調整做法,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/14.jpg,這一段的示意照——擋風玻璃下緣怎麼擦？,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/15.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,已放 AI 生成圖
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/16.jpg,本篇工具平拍（全部擺在一起俯拍）——布的準備,已放品牌現有素材（可換實拍）
+glass,inside-haze,車窗內側霧霧的、越擦越花怎麼辦？內側玻璃正確擦法,public/images/glass/inside-haze/17.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/01.jpg,同一面擋風玻璃沖水的對比，有油膜時水縮成一塊一塊、去完油膜後水攤成一片,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/02.jpg,這一段的示意照——油膜會造成哪些問題？,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/03.jpg,不同狀況並排對照（輕微／中等／嚴重）——怎麼判斷玻璃有沒有油膜？,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/04.jpg,本篇工具平拍（全部擺在一起俯拍）——去油膜前要準備什麼？,已放品牌現有素材（可換實拍）
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/05.jpg,步驟 1：停在陰涼處，等玻璃降溫 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/06.jpg,步驟 2：把玻璃徹底沖濕，雨刷立起來 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/07.jpg,步驟 3：海綿沾粉，小區塊畫圈擦 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/08.jpg,步驟 4：用「水膜」判斷這一塊好了沒 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/09.jpg,步驟 5：大量清水沖乾淨 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/10.jpg,步驟 6：擦乾並檢查 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/11.jpg,海綿沾粉在濕玻璃上畫圈的手部特寫,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/12.jpg,這一段的示意照——去完油膜要不要上撥水？,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/13.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+glass,oil-film-removal,擋風玻璃油膜怎麼去除？雨天、夜裡看不清的原因與完整教學,public/images/glass/oil-film-removal/14.jpg,平常預防做法的情境照——平常怎麼減少油膜累積？,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/01.jpg,問題實況近拍——下雨天後照鏡為什麼看不清？,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/02.jpg,雨天後照鏡上布滿水珠的畫面,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/04.jpg,步驟 1：清潔鏡面 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/05.jpg,步驟 2：潑水檢查油膜 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/06.jpg,步驟 3：有油膜就去油膜 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/07.jpg,步驟 4：上撥水 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/08.jpg,步驟 5：檢查 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/09.jpg,這一段的示意照——鏡殼也一起顧,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/10.jpg,這一段的示意照——後照鏡起霧怎麼辦？,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/11.jpg,不同情況／材質對照照——不同後照鏡的處理差別,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/12.jpg,這一段的示意照——雨天開車時的應急做法,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/13.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/14.jpg,這一段的示意照——側窗也一起處理,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/15.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：雨天變換車道看不清楚,已放 AI 生成圖
+glass,side-mirror-rain,下雨天後照鏡看不清楚怎麼辦？後照鏡撥水處理方法,public/images/glass/side-mirror-rain/16.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/01.jpg,問題實況近拍——撥水劑是什麼？什麼情況需要？,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/02.jpg,不同情況／材質對照照——三種撥水選擇比較,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/03.jpg,上完撥水後，雨天水珠在擋風玻璃上滾走的畫面,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/04.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/05.jpg,步驟 1：去油膜、擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/06.jpg,步驟 2：噴在布上，不要直接噴玻璃 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/07.jpg,步驟 3：分區擦開 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/08.jpg,步驟 4：換乾淨的布擦亮 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/09.jpg,步驟 1：陰涼、乾燥、乾淨 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/10.jpg,步驟 2：分區薄塗 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/11.jpg,步驟 3：靜置，不要放太久 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/12.jpg,步驟 4：擦到完全透明 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/13.jpg,步驟 5：養護期避免碰水 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/14.jpg,不同情況／材質對照照——依你的用車情況選擇,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/15.jpg,不同情況／材質對照照——撥水效果在不同車速的差別,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/16.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/17.jpg,這一段的示意照——撥水和雨刷的搭配,已放 AI 生成圖
+glass,water-repellent-choice,玻璃撥水劑怎麼選？噴霧型和長效鍍膜差在哪、多久補一次,public/images/glass/water-repellent-choice/18.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/01.jpg,問題實況近拍——玻璃水垢是什麼？,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/02.jpg,擋風玻璃乾掉後一點一點白色水垢的近拍,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/03.jpg,問題實況近拍——為什麼一般玻璃清潔劑洗不掉？,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/04.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/05.jpg,步驟 1：停在陰涼處 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/06.jpg,步驟 2：把玻璃沖濕 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/07.jpg,步驟 3：海綿沾粉，在水垢處畫圈擦 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/08.jpg,步驟 4：沖水檢查 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/09.jpg,步驟 5：大量清水沖乾淨 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/10.jpg,步驟 6：馬上用乾布擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/11.jpg,這一段的示意照——醋、檸檬酸、鋼絲絨可以用嗎？,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/12.jpg,容易出問題的位置標示（全車或局部標註）——不同位置的水垢,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/13.jpg,不同狀況並排對照（輕微／中等／嚴重）——怎麼判斷水垢的嚴重程度？,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/14.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/15.jpg,這一段的示意照——處理完要上撥水嗎？,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/16.jpg,平常預防做法的情境照——平常的小習慣,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/17.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：洗車後自然風乾的前擋,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/18.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+glass,water-spots,擋風玻璃上一點一點白白的水垢怎麼去除？雨痕、水斑處理法,public/images/glass/water-spots/19.jpg,平常預防做法的情境照——怎麼避免水垢一直長？,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/01.jpg,問題實況近拍——車窗為什麼會起霧？,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/02.jpg,雨天擋風玻璃內側起霧的畫面,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/03.jpg,步驟 1：打開 A/C 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/04.jpg,步驟 2：風向調到擋風玻璃 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/05.jpg,步驟 3：切換到外循環 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/06.jpg,步驟 4：溫度可以調高 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/07.jpg,步驟 5：後擋按除霧鍵 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/08.jpg,這一段的示意照——外側起霧：怎麼處理？,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/09.jpg,平常預防做法的情境照——讓車窗不容易起霧的平常習慣,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/10.jpg,不同情況／材質對照照——不同季節、不同情況的除霧設定,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/11.jpg,問題實況近拍——為什麼內循環容易起霧？,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/12.jpg,這一段的示意照——開車時起霧的安全做法,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/13.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完內側清潔後怎麼檢查效果？,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/14.jpg,這一段的示意照——冷氣濾網也會影響,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/15.jpg,這一段的示意照——讓車內濕氣少一點,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/16.jpg,這一段的示意照——外側起霧的額外提醒,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/17.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：冬天雨天的早上,已放 AI 生成圖
+glass,window-fog,下雨天車窗起霧怎麼辦？內側、外側起霧的原因與快速除霧,public/images/glass/window-fog/18.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/01.jpg,擋風玻璃上撥水層剝落、水珠一半滾一半攤的畫面,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/02.jpg,不同狀況並排對照（輕微／中等／嚴重）——怎麼判斷問題出在哪？,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/04.jpg,步驟 1：先清潔雨刷膠條 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/05.jpg,步驟 2：檢查膠條，該換就換 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/06.jpg,步驟 3：把舊撥水整個去掉 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/07.jpg,步驟 4：沖乾淨、擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/08.jpg,步驟 5：重新薄塗撥水 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/09.jpg,步驟 6：試刷 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/10.jpg,不同情況／材質對照照——雨刷跳動的不同表現,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/11.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——雨刷膠條的檢查方法,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/12.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼確認問題解決了？,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/13.jpg,平常預防做法的情境照——雨刷的日常保養,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/14.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：上完撥水後雨刷咯咯跳,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/15.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+glass,wiper-chatter-after-coating,上完撥水或玻璃鍍膜後雨刷會跳、有聲音？原因和解法,public/images/glass/wiper-chatter-after-coating/16.jpg,平常預防做法的情境照——怎麼避免下次又跳？,已放 AI 生成圖
+glass,wiper-still-blurry,雨刷刷完還是一片模糊，是雨刷壞了嗎？先檢查這三件事,public/images/glass/wiper-still-blurry/01.jpg,雨刷刷過後玻璃上留下一條條水痕的畫面,已放 AI 生成圖
+glass,wiper-still-blurry,雨刷刷完還是一片模糊，是雨刷壞了嗎？先檢查這三件事,public/images/glass/wiper-still-blurry/02.jpg,第 1 步：潑水檢查玻璃有沒有油膜 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,wiper-still-blurry,雨刷刷完還是一片模糊，是雨刷壞了嗎？先檢查這三件事,public/images/glass/wiper-still-blurry/03.jpg,第 2 步：清潔雨刷膠條 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,wiper-still-blurry,雨刷刷完還是一片模糊，是雨刷壞了嗎？先檢查這三件事,public/images/glass/wiper-still-blurry/04.jpg,第 3 步：檢查膠條狀況 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,wiper-still-blurry,雨刷刷完還是一片模糊，是雨刷壞了嗎？先檢查這三件事,public/images/glass/wiper-still-blurry/05.jpg,第 4 步：檢查雨刷臂 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,wiper-still-blurry,雨刷刷完還是一片模糊，是雨刷壞了嗎？先檢查這三件事,public/images/glass/wiper-still-blurry/06.jpg,第 5 步：檢查撥水層 的操作畫面（手部近拍）,已放 AI 生成圖
+glass,wiper-still-blurry,雨刷刷完還是一片模糊，是雨刷壞了嗎？先檢查這三件事,public/images/glass/wiper-still-blurry/07.jpg,本篇工具平拍（全部擺在一起俯拍）——排查時要準備什麼？,已放品牌現有素材（可換實拍）
+glass,wiper-still-blurry,雨刷刷完還是一片模糊，是雨刷壞了嗎？先檢查這三件事,public/images/glass/wiper-still-blurry/08.jpg,不同情況／材質對照照——不同的模糊樣子，代表不同問題,已放 AI 生成圖
+glass,wiper-still-blurry,雨刷刷完還是一片模糊，是雨刷壞了嗎？先檢查這三件事,public/images/glass/wiper-still-blurry/09.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼確認改善了？,已放 AI 生成圖
+glass,wiper-still-blurry,雨刷刷完還是一片模糊，是雨刷壞了嗎？先檢查這三件事,public/images/glass/wiper-still-blurry/10.jpg,這一段的示意照——雨刷水也有影響,已放 AI 生成圖
+glass,wiper-still-blurry,雨刷刷完還是一片模糊，是雨刷壞了嗎？先檢查這三件事,public/images/glass/wiper-still-blurry/11.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+glass,wiper-still-blurry,雨刷刷完還是一片模糊，是雨刷壞了嗎？先檢查這三件事,public/images/glass/wiper-still-blurry/12.jpg,平常預防做法的情境照——平常怎麼讓雨刷刷得乾淨？,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/01.jpg,問題實況近拍——中控台擦完有痕的 3 個原因,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/02.jpg,陽光下中控台擦痕與反光的畫面,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/04.jpg,步驟 1：停在陰涼處，車內降溫 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/05.jpg,步驟 2：先除灰塵 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/06.jpg,步驟 3：清潔劑噴在布上 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/07.jpg,步驟 4：一區一區、順著同一個方向擦 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/08.jpg,步驟 5：乾布收乾 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/09.jpg,步驟 6：想保護就上一層薄的 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/10.jpg,這一段的示意照——螢幕、亮面飾板要另外處理,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/11.jpg,不同情況／材質對照照——不同材質的儀表板怎麼調整,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/12.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查有沒有留痕？,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/13.jpg,不同情況／材質對照照——出風口怎麼清比較快？,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/14.jpg,平常預防做法的情境照——平常怎麼讓中控台少擦幾次？,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/15.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+interior,dashboard-streaks,中控台一擦就有痕、霧霧的怎麼辦？儀表板清潔不留痕,public/images/interior/dashboard-streaks/16.jpg,這一段的示意照——儀表板已經曬到發白、龜裂怎麼辦？,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/01.jpg,問題實況近拍——為什麼布椅會留下一圈水痕？,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/02.jpg,布椅上一圈一圈水痕的近拍,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/04.jpg,步驟 1：徹底吸塵 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/05.jpg,步驟 2：找不顯眼處測試 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/06.jpg,步驟 3：清潔劑噴在刷子或布上 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/07.jpg,步驟 4：以縫線為範圍整片刷 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/08.jpg,步驟 5：濕布吸、乾布壓 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/09.jpg,步驟 6：通風乾燥 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/10.jpg,不同情況／材質對照照——實際狀況怎麼調整做法,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/11.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查有沒有清好？,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/12.jpg,平常預防做法的情境照——布椅的日常保養習慣,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/13.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：副駕駛座的咖啡漬,已放 AI 生成圖
+interior,fabric-seat-stains,布椅有汙漬、一圈一圈的水痕怎麼清？布面座椅清潔法,public/images/interior/fabric-seat-stains/14.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/01.jpg,駕駛座側邊靠墊常摩擦位置的近拍（清潔前）,已放 AI 生成圖
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/02.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——先確認你的座椅是什麼材質,已放 AI 生成圖
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/03.jpg,本篇工具平拍（全部擺在一起俯拍）——皮椅保養要準備什麼？,已放品牌現有素材（可換實拍）
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/04.jpg,步驟 1：先吸塵 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/05.jpg,步驟 2：找不顯眼處先測試 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/06.jpg,步驟 3：清潔劑噴在布上，一區一區擦 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/07.jpg,步驟 4：縫線和紋路用軟刷 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/08.jpg,步驟 5：擦掉殘留，等皮面乾 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/09.jpg,步驟 6：上保養，再把多的擦掉 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/10.jpg,清潔時超纖布擦下來的髒汙顏色,已放 AI 生成圖
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/11.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/12.jpg,這一段的示意照——皮椅已經龜裂了怎麼辦？,已放 AI 生成圖
+interior,leather-seat-care,皮椅變硬、出現細紋怎麼保養？汽車皮椅清潔保養完整教學,public/images/interior/leather-seat-care/13.jpg,平常預防做法的情境照——平常怎麼讓皮椅老得慢一點？,已放 AI 生成圖
+interior,mold-odor,車內有霉味怎麼辦？冷氣霉味與座椅發霉的原因和處理,public/images/interior/mold-odor/01.jpg,問題實況近拍——車內霉味從哪裡來？,已放 AI 生成圖
+interior,mold-odor,車內有霉味怎麼辦？冷氣霉味與座椅發霉的原因和處理,public/images/interior/mold-odor/02.jpg,皮椅縫線處出現發霉白點的近拍,已放 AI 生成圖
+interior,mold-odor,車內有霉味怎麼辦？冷氣霉味與座椅發霉的原因和處理,public/images/interior/mold-odor/03.jpg,這一段的示意照——冷氣霉味怎麼處理？,已放 AI 生成圖
+interior,mold-odor,車內有霉味怎麼辦？冷氣霉味與座椅發霉的原因和處理,public/images/interior/mold-odor/04.jpg,這一段的示意照——座椅、地毯有霉味怎麼處理？,已放 AI 生成圖
+interior,mold-odor,車內有霉味怎麼辦？冷氣霉味與座椅發霉的原因和處理,public/images/interior/mold-odor/05.jpg,不同狀況並排對照（輕微／中等／嚴重）——霉味跟其他車內異味怎麼分辨？,已放 AI 生成圖
+interior,mold-odor,車內有霉味怎麼辦？冷氣霉味與座椅發霉的原因和處理,public/images/interior/mold-odor/06.jpg,這一段的示意照——怎麼找車內積水？,已放 AI 生成圖
+interior,mold-odor,車內有霉味怎麼辦？冷氣霉味與座椅發霉的原因和處理,public/images/interior/mold-odor/07.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——處理完怎麼確認味道沒了？,已放 AI 生成圖
+interior,mold-odor,車內有霉味怎麼辦？冷氣霉味與座椅發霉的原因和處理,public/images/interior/mold-odor/08.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+interior,mold-odor,車內有霉味怎麼辦？冷氣霉味與座椅發霉的原因和處理,public/images/interior/mold-odor/09.jpg,平常預防做法的情境照——平常怎麼預防？,已放 AI 生成圖
+interior,pet-hair,帶寵物上車後的毛和髒汙怎麼清？毛孩車內清潔法,public/images/interior/pet-hair/01.jpg,後座布椅上卡滿寵物毛的近拍,已放 AI 生成圖
+interior,pet-hair,帶寵物上車後的毛和髒汙怎麼清？毛孩車內清潔法,public/images/interior/pet-hair/02.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+interior,pet-hair,帶寵物上車後的毛和髒汙怎麼清？毛孩車內清潔法,public/images/interior/pet-hair/03.jpg,這一段的示意照——除毛步驟,已放 AI 生成圖
+interior,pet-hair,帶寵物上車後的毛和髒汙怎麼清？毛孩車內清潔法,public/images/interior/pet-hair/04.jpg,這一段的示意照——清口水、腳印、汙漬,已放 AI 生成圖
+interior,pet-hair,帶寵物上車後的毛和髒汙怎麼清？毛孩車內清潔法,public/images/interior/pet-hair/05.jpg,這一段的示意照——車內有寵物味怎麼辦？,已放 AI 生成圖
+interior,pet-hair,帶寵物上車後的毛和髒汙怎麼清？毛孩車內清潔法,public/images/interior/pet-hair/06.jpg,本篇工具平拍（全部擺在一起俯拍）——讓清潔變輕鬆的 5 個準備,已放品牌現有素材（可換實拍）
+interior,pet-hair,帶寵物上車後的毛和髒汙怎麼清？毛孩車內清潔法,public/images/interior/pet-hair/07.jpg,不同情況／材質對照照——不同毛孩、不同毛量的做法,已放 AI 生成圖
+interior,pet-hair,帶寵物上車後的毛和髒汙怎麼清？毛孩車內清潔法,public/images/interior/pet-hair/08.jpg,容易出問題的位置標示（全車或局部標註）——最容易藏毛的地方,已放 AI 生成圖
+interior,pet-hair,帶寵物上車後的毛和髒汙怎麼清？毛孩車內清潔法,public/images/interior/pet-hair/09.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,已放 AI 生成圖
+interior,pet-hair,帶寵物上車後的毛和髒汙怎麼清？毛孩車內清潔法,public/images/interior/pet-hair/10.jpg,平常預防做法的情境照——平常的維護節奏,已放 AI 生成圖
+interior,pet-hair,帶寵物上車後的毛和髒汙怎麼清？毛孩車內清潔法,public/images/interior/pet-hair/11.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：帶狗去海邊之後,已放 AI 生成圖
+interior,pet-hair,帶寵物上車後的毛和髒汙怎麼清？毛孩車內清潔法,public/images/interior/pet-hair/12.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+interior,spilled-drink,座椅打翻飲料怎麼辦？奶茶、咖啡灑到車上的正確處理順序,public/images/interior/spilled-drink/01.jpg,問題實況近拍——為什麼打翻飲料這麼麻煩？,已放 AI 生成圖
+interior,spilled-drink,座椅打翻飲料怎麼辦？奶茶、咖啡灑到車上的正確處理順序,public/images/interior/spilled-drink/02.jpg,用乾布按壓吸取座椅上飲料的手部畫面,已放 AI 生成圖
+interior,spilled-drink,座椅打翻飲料怎麼辦？奶茶、咖啡灑到車上的正確處理順序,public/images/interior/spilled-drink/03.jpg,這一段的示意照——回家後的清潔步驟,已放 AI 生成圖
+interior,spilled-drink,座椅打翻飲料怎麼辦？奶茶、咖啡灑到車上的正確處理順序,public/images/interior/spilled-drink/04.jpg,這一段的示意照——已經有臭酸味了怎麼辦？,已放 AI 生成圖
+interior,spilled-drink,座椅打翻飲料怎麼辦？奶茶、咖啡灑到車上的正確處理順序,public/images/interior/spilled-drink/05.jpg,容易出問題的位置標示（全車或局部標註）——不同飲料、不同位置的處理差別,已放 AI 生成圖
+interior,spilled-drink,座椅打翻飲料怎麼辦？奶茶、咖啡灑到車上的正確處理順序,public/images/interior/spilled-drink/06.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——怎麼確認真的處理好了？,已放 AI 生成圖
+interior,spilled-drink,座椅打翻飲料怎麼辦？奶茶、咖啡灑到車上的正確處理順序,public/images/interior/spilled-drink/07.jpg,這一段的示意照——處理完的乾燥技巧,已放 AI 生成圖
+interior,spilled-drink,座椅打翻飲料怎麼辦？奶茶、咖啡灑到車上的正確處理順序,public/images/interior/spilled-drink/08.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+interior,spilled-drink,座椅打翻飲料怎麼辦？奶茶、咖啡灑到車上的正確處理順序,public/images/interior/spilled-drink/09.jpg,平常預防做法的情境照——怎麼預防？,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/01.jpg,問題實況近拍——方向盤為什麼會黏？,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/02.jpg,方向盤常握位置變亮、變深的近拍,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/04.jpg,步驟 1：方向盤回正、引擎熄火 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/05.jpg,步驟 2：清潔劑噴在布上 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/06.jpg,步驟 3：整圈擦，從最髒的地方開始 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/07.jpg,步驟 4：紋路和縫線用軟刷 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/08.jpg,步驟 5：乾淨布擦掉殘留 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/09.jpg,步驟 6：上一層保護 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/10.jpg,這一段的示意照——順手一起清：車上最常摸的地方,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/11.jpg,不同情況／材質對照照——不同使用習慣，方向盤的狀況也不同,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/12.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼判斷有沒有清乾淨？,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/13.jpg,這一段的示意照——方向盤已經磨損、脫皮怎麼辦？,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/14.jpg,這一段的示意照——安全提醒,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/15.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：二手車的黏黏方向盤,已放 AI 生成圖
+interior,sticky-steering-wheel,方向盤黏黏的、摸起來油油的怎麼清？方向盤清潔與保養,public/images/interior/sticky-steering-wheel/16.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/01.jpg,問題實況近拍——Alcantara 是什麼？跟真麂皮一樣嗎？,已放 AI 生成圖
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/02.jpg,Alcantara 方向盤常握位置變扁變亮的近拍,已放 AI 生成圖
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/03.jpg,本篇工具平拍（全部擺在一起俯拍）——深層清潔要準備什麼？,已放品牌現有素材（可換實拍）
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/04.jpg,步驟 1：先除塵 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/05.jpg,步驟 2：清潔劑打成泡沫 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/06.jpg,步驟 3：泡沫放在刷子上，輕刷 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/07.jpg,步驟 4：擰乾的濕布帶走髒汙 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/08.jpg,步驟 5：讓它自然乾 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/09.jpg,步驟 6：把絨毛刷起來 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/10.jpg,這一段的示意照——絕對不要做的事,待補
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/11.jpg,平常預防做法的情境照——怎麼讓 Alcantara 維持久一點？,待補
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/12.jpg,容易出問題的位置標示（全車或局部標註）——不同位置的 Alcantara 怎麼調整,待補
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/13.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查有沒有做好？,待補
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/14.jpg,這一段的示意照——牛仔褲染色怎麼辦？,待補
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/15.jpg,平常預防做法的情境照——平常的小習慣,待補
+interior,suede-alcantara,麂皮、Alcantara 座椅和方向盤怎麼清？變扁變亮的救法,public/images/interior/suede-alcantara/16.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：開了三年的 Alcantara 方向盤,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/01.jpg,問題實況近拍——防曬乳為什麼會留下白痕？,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/02.jpg,皮椅側邊沾到防曬乳的白色痕跡近拍,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/04.jpg,步驟 1：越早處理越好 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/05.jpg,步驟 2：清潔劑噴在布上 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/06.jpg,步驟 3：在痕跡上輕擦 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/07.jpg,步驟 4：乾淨布擦掉殘留 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/08.jpg,步驟 5：上一層護膜 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/09.jpg,這一段的示意照——卸妝水、廚房清潔劑、嬰兒油能用嗎？,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/10.jpg,不同情況／材質對照照——不同材質沾到防曬乳的處理差別,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/11.jpg,不同狀況並排對照（輕微／中等／嚴重）——哪一種防曬乳最容易留痕？,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/12.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼確認清乾淨？,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/13.jpg,平常預防做法的情境照——夏天的內裝保養節奏,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/14.jpg,這一段的示意照——已經放很久、清不掉怎麼辦？,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/15.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：夏天門板扶手的白痕,已放品牌現有素材（可換實拍）
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/16.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+interior,sunscreen-stains,皮椅沾到防曬乳、化妝品，出現白白的痕跡怎麼清？,public/images/interior/sunscreen-stains/17.jpg,平常預防做法的情境照——怎麼預防？,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/01.jpg,問題實況近拍——為什麼車用螢幕要特別小心？,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/02.jpg,中控螢幕上指紋油汙在陽光下的畫面,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/04.jpg,步驟 1：關螢幕，或開啟清潔模式 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/05.jpg,步驟 2：乾布輕擦 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/06.jpg,步驟 3：油汙重才用清潔劑 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/07.jpg,步驟 4：乾布收乾 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/08.jpg,步驟 5：檢查邊框 的操作畫面（手部近拍）,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/09.jpg,這一段的示意照——螢幕旁邊的亮面飾板怎麼擦？,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/10.jpg,這一段的示意照——車上還有哪些螢幕和鏡面？,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/11.jpg,不同狀況並排對照（輕微／中等／嚴重）——怎麼判斷是指紋，還是塗層受損？,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/12.jpg,不同情況／材質對照照——一條好用的螢幕布要怎麼選？,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/13.jpg,平常預防做法的情境照——防止螢幕一直髒的小習慣,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/14.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：每天通勤的中控螢幕,已放 AI 生成圖
+interior,touchscreen,中控螢幕都是指紋怎麼擦？車用觸控螢幕清潔，不要用酒精,public/images/interior/touchscreen/15.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,已放 AI 生成圖
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/01.jpg,問題實況近拍——鳥屎為什麼會傷車漆？,已放 AI 生成圖
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/02.jpg,鳥屎清除後在車漆上留下的霧狀痕跡近拍,待補
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/04.jpg,這一段的示意照——外出時的緊急處理,待補
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/05.jpg,步驟 1：沖水 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/06.jpg,步驟 2：頑固的用萬用清潔劑 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/07.jpg,步驟 3：擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/08.jpg,步驟 4：補保護 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/09.jpg,這一段的示意照——已經留下痕跡怎麼辦？,待補
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/10.jpg,平常預防做法的情境照——怎麼預防？,待補
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/11.jpg,不同情況／材質對照照——不同情況的處理優先順序,已放 AI 生成圖
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/12.jpg,這一段的示意照——車上的「鳥屎急救包」,待補
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/13.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/14.jpg,問題實況近拍——為什麼有時候清乾淨了，還是留下痕跡？,已放 AI 生成圖
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/15.jpg,不同情況／材質對照照——停車位的選擇,已放 AI 生成圖
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/16.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：停車場發現引擎蓋上的鳥屎,已放 AI 生成圖
+paint,bird-droppings,鳥屎沾到車漆要多快處理？不傷漆的清除方法,public/images/paint/bird-droppings/17.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+paint,dull-after-wash,洗完車還是霧霧的、不亮？車漆恢復光澤的三步驟,public/images/paint/dull-after-wash/01.jpg,問題實況近拍——洗完車還是霧，可能的 5 個原因,已放 AI 生成圖
+paint,dull-after-wash,洗完車還是霧霧的、不亮？車漆恢復光澤的三步驟,public/images/paint/dull-after-wash/02.jpg,同一片引擎蓋處理前霧面與三步驟後的光澤對比,待補
+paint,dull-after-wash,洗完車還是霧霧的、不亮？車漆恢復光澤的三步驟,public/images/paint/dull-after-wash/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+paint,dull-after-wash,洗完車還是霧霧的、不亮？車漆恢復光澤的三步驟,public/images/paint/dull-after-wash/04.jpg,第一步：去鐵粉 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,dull-after-wash,洗完車還是霧霧的、不亮？車漆恢復光澤的三步驟,public/images/paint/dull-after-wash/05.jpg,第二步：美容蠟整理漆面 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,dull-after-wash,洗完車還是霧霧的、不亮？車漆恢復光澤的三步驟,public/images/paint/dull-after-wash/06.jpg,第三步：QD 噴霧上保護 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,dull-after-wash,洗完車還是霧霧的、不亮？車漆恢復光澤的三步驟,public/images/paint/dull-after-wash/07.jpg,平常預防做法的情境照——之後怎麼維持？,待補
+paint,dull-after-wash,洗完車還是霧霧的、不亮？車漆恢復光澤的三步驟,public/images/paint/dull-after-wash/08.jpg,不同情況／材質對照照——不同車色的霧化特徵,已放 AI 生成圖
+paint,dull-after-wash,洗完車還是霧霧的、不亮？車漆恢復光澤的三步驟,public/images/paint/dull-after-wash/09.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——三步驟做完怎麼檢查？,待補
+paint,dull-after-wash,洗完車還是霧霧的、不亮？車漆恢復光澤的三步驟,public/images/paint/dull-after-wash/10.jpg,不同狀況並排對照（輕微／中等／嚴重）——怎麼分辨是「髒」還是「傷」？,已放 AI 生成圖
+paint,dull-after-wash,洗完車還是霧霧的、不亮？車漆恢復光澤的三步驟,public/images/paint/dull-after-wash/11.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：先試半片引擎蓋,已放 AI 生成圖
+paint,dull-after-wash,洗完車還是霧霧的、不亮？車漆恢復光澤的三步驟,public/images/paint/dull-after-wash/12.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/01.jpg,問題實況近拍——車漆粗粗的，可能是什麼？,已放 AI 生成圖
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/02.jpg,問題實況近拍——鐵粉從哪來？,已放 AI 生成圖
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/03.jpg,白色車身下緣的橘色鐵粉鏽點近拍,待補
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/04.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/05.jpg,步驟 1：停在陰涼處，車身冷卻 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/06.jpg,步驟 2：先洗車 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/07.jpg,步驟 3：分區噴上 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/08.jpg,步驟 4：靜置 30 秒到 2 分鐘 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/09.jpg,步驟 5：徹底沖乾淨 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/10.jpg,步驟 6：擦乾、再摸一次 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/11.jpg,這一段的示意照——做完一定要補保護,待補
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/12.jpg,不同情況／材質對照照——什麼車、什麼環境比較容易有鐵粉？,已放 AI 生成圖
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/13.jpg,這一段的示意照——去鐵粉之後，還有粗粗的怎麼辦？,待補
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/14.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/15.jpg,這一段的示意照——可以只做車身下半部嗎？,待補
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/16.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：白色休旅車的橘色小點,已放 AI 生成圖
+paint,paint-iron-fallout,車漆摸起來粗粗的是什麼？漆面鐵粉怎麼去除,public/images/paint/paint-iron-fallout/17.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/01.jpg,這一段的示意照——露天停車的 4 大威脅,待補
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/02.jpg,露天停車多年的車頂與車門側面色澤對比,待補
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/04.jpg,平常預防做法的情境照——保養節奏,待補
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/05.jpg,不同情況／材質對照照——停車位的選擇,已放 AI 生成圖
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/06.jpg,這一段的示意照——要不要用車罩？,待補
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/07.jpg,這一段的示意照——要不要做店家鍍膜？,待補
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/08.jpg,不同情況／材質對照照——不同季節的重點,已放 AI 生成圖
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/09.jpg,平常預防做法的情境照——露天停車的一週快速保養（15 分鐘版）,待補
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/10.jpg,不同狀況並排對照（輕微／中等／嚴重）——怎麼判斷保護層還在不在？,已放 AI 生成圖
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/11.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完保養怎麼檢查？,待補
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/12.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：路邊停車的上班族,已放 AI 生成圖
+paint,outdoor-parking,露天停車一直曬太陽，車漆要怎麼顧？戶外車保養重點,public/images/paint/outdoor-parking/13.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/01.jpg,問題實況近拍——QD 鍍膜噴霧是什麼？,已放 AI 生成圖
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/02.jpg,QD 噴霧噴在超纖布上、分區擦引擎蓋的手部畫面,待補
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/03.jpg,步驟 1：先洗車 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/04.jpg,步驟 2：車身微濕或全乾都可以 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/05.jpg,步驟 3：噴在布上，不要直接噴車 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/06.jpg,步驟 4：分區擦 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/07.jpg,步驟 5：馬上換乾淨的布擦亮 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/08.jpg,步驟 6：換下一區 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/09.jpg,這一段的示意照——用量怎麼抓？,待補
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/10.jpg,這一段的示意照——QD 噴霧還能用在哪？,待補
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/11.jpg,不同情況／材質對照照——撥水型和增亮型怎麼選？,已放 AI 生成圖
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/12.jpg,容易出問題的位置標示（全車或局部標註）——不同部位怎麼噴,待補
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/13.jpg,這一段的示意照——一台車的施工順序,待補
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/14.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/15.jpg,平常預防做法的情境照——布的保養,待補
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/16.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：一般轎車 15 分鐘做完,已放品牌現有素材（可換實拍）
+paint,qd-spray-how-to,鍍膜噴霧（QD 噴霧）怎麼用？多久噴一次、會不會留痕,public/images/paint/qd-spray-how-to/17.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/01.jpg,問題實況近拍——殘膠為什麼這麼難清？,已放 AI 生成圖
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/02.jpg,問題實況近拍——為什麼不要用指甲、刀片摳？,已放 AI 生成圖
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/03.jpg,撕完停車證後車漆上的殘膠與黏灰狀態近拍,待補
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/04.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/05.jpg,步驟 1：停在陰涼處、車身冷卻 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/06.jpg,步驟 2：把殘膠周圍擦乾淨 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/07.jpg,步驟 3：噴柏油清潔劑，等 30～60 秒 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/08.jpg,步驟 4：用布輕輕推掉 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/09.jpg,步驟 5：重複一兩次 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/10.jpg,步驟 6：沖水或擦乾淨，補保護 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/11.jpg,這一段的示意照——玻璃上的停車證、ETC 貼紙,待補
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/12.jpg,這一段的示意照——塑膠件上的殘膠,待補
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/13.jpg,容易出問題的位置標示（全車或局部標註）——不同貼紙、不同位置的難度,待補
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/14.jpg,這一段的示意照——撕下來之後，貼紙的形狀還在怎麼辦？,待補
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/15.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/16.jpg,這一段的示意照——包膜或犀牛皮上的貼紙,待補
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/17.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：撕掉舊的停車場貼紙,已放 AI 生成圖
+paint,sticker-residue,車身貼紙、停車證殘膠怎麼去除？不刮傷車漆的做法,public/images/paint/sticker-residue/18.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/01.jpg,這一段的示意照——三種髒汙的特性,待補
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/02.jpg,車頭保桿上的蟲屍與車門下緣柏油點近拍,待補
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/04.jpg,步驟 1：車體冷卻、停在陰涼處 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/05.jpg,步驟 2：先洗車或沖水 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/06.jpg,步驟 3：擦乾髒汙處 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/07.jpg,步驟 4：噴上、等 30～60 秒 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/08.jpg,步驟 5：用水沖掉，或用布輕擦 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/09.jpg,步驟 6：徹底沖乾淨、擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/10.jpg,這一段的示意照——清完記得補保護,待補
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/11.jpg,不同情況／材質對照照——不同髒汙的小技巧,已放 AI 生成圖
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/12.jpg,不同情況／材質對照照——不同季節、不同路線會遇到什麼？,已放 AI 生成圖
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/13.jpg,這一段的示意照——擋風玻璃上的蟲屍怎麼辦？,待補
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/14.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/15.jpg,這一段的示意照——處理後留下痕跡怎麼辦？,待補
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/16.jpg,本篇工具平拍（全部擺在一起俯拍）——長途出發前的小準備,已放品牌現有素材（可換實拍）
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/17.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：夏天夜間跑完高速,已放品牌現有素材（可換實拍）
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/18.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+paint,tar-bugs,車身沾到柏油、蟲屍、樹汁怎麼清才不傷漆？,public/images/paint/tar-bugs/19.jpg,平常預防做法的情境照——怎麼預防？,待補
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/01.jpg,問題實況近拍——水痕是怎麼形成的？,已放 AI 生成圖
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/02.jpg,問題實況近拍——為什麼有些車、有些時候特別嚴重？,已放 AI 生成圖
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/03.jpg,深色車引擎蓋上一圈圈水痕在陽光下的畫面,待補
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/04.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/05.jpg,步驟 1：停在陰涼處，車身冷卻 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/06.jpg,步驟 2：先洗車、擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/07.jpg,步驟 3：少量美容蠟擠在海綿上 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/08.jpg,步驟 4：畫圓均勻塗抹 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/09.jpg,步驟 5：等 30 秒到 1 分鐘呈霧狀 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/10.jpg,步驟 6：乾淨的布擦亮、檢查 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/11.jpg,平常預防做法的情境照——預防水痕最有效的兩件事,待補
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/12.jpg,平常預防做法的情境照——其他預防小技巧,待補
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/13.jpg,這一段的示意照——正確擦乾的方法,待補
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/14.jpg,不同情況／材質對照照——不同顏色的車，水痕狀況不同,已放 AI 生成圖
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/15.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/16.jpg,這一段的示意照——下雨後要不要馬上洗車？,待補
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/17.jpg,這一段的示意照——硬水地區的額外注意,待補
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/18.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：黑色車的引擎蓋水痕,已放 AI 生成圖
+paint,water-spots-paint,洗完車有一圈一圈的水痕怎麼辦？車漆水痕水垢處理與預防,public/images/paint/water-spots-paint/19.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+paint,wax-vs-coating,打蠟還是鍍膜？懶人車主該選哪一個,public/images/paint/wax-vs-coating/01.jpg,問題實況近拍——三種保護是什麼？,已放 AI 生成圖
+paint,wax-vs-coating,打蠟還是鍍膜？懶人車主該選哪一個,public/images/paint/wax-vs-coating/02.jpg,同一片引擎蓋打蠟、QD 噴霧、無保護三區的撥水對比,待補
+paint,wax-vs-coating,打蠟還是鍍膜？懶人車主該選哪一個,public/images/paint/wax-vs-coating/03.jpg,不同情況／材質對照照——怎麼選？,已放 AI 生成圖
+paint,wax-vs-coating,打蠟還是鍍膜？懶人車主該選哪一個,public/images/paint/wax-vs-coating/04.jpg,平常預防做法的情境照——鍍膜車還要保養嗎？,待補
+paint,wax-vs-coating,打蠟還是鍍膜？懶人車主該選哪一個,public/images/paint/wax-vs-coating/05.jpg,這一段的示意照——懶人最實際的保護節奏,待補
+paint,wax-vs-coating,打蠟還是鍍膜？懶人車主該選哪一個,public/images/paint/wax-vs-coating/06.jpg,這一段的示意照——QD 噴霧的基本用法,待補
+paint,wax-vs-coating,打蠟還是鍍膜？懶人車主該選哪一個,public/images/paint/wax-vs-coating/07.jpg,這一段的示意照——最常見的誤解,待補
+paint,wax-vs-coating,打蠟還是鍍膜？懶人車主該選哪一個,public/images/paint/wax-vs-coating/08.jpg,這一段的示意照——決定前可以先問自己的 5 個問題,待補
+paint,wax-vs-coating,打蠟還是鍍膜？懶人車主該選哪一個,public/images/paint/wax-vs-coating/09.jpg,不同情況／材質對照照——不同保護方式的實際使用感受,已放 AI 生成圖
+paint,wax-vs-coating,打蠟還是鍍膜？懶人車主該選哪一個,public/images/paint/wax-vs-coating/10.jpg,不同情況／材質對照照——選擇店家鍍膜時要問的事,已放 AI 生成圖
+paint,wax-vs-coating,打蠟還是鍍膜？懶人車主該選哪一個,public/images/paint/wax-vs-coating/11.jpg,這一段的示意照——換保護方式要注意什麼？,待補
+paint,wax-vs-coating,打蠟還是鍍膜？懶人車主該選哪一個,public/images/paint/wax-vs-coating/12.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：兩種車主的選擇,已放 AI 生成圖
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/01.jpg,問題實況近拍——黑水痕是什麼？,已放 AI 生成圖
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/02.jpg,問題實況近拍——為什麼白車特別明顯？什麼季節最多？,已放 AI 生成圖
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/03.jpg,白車車門接縫下方黑色水痕的近拍,待補
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/04.jpg,問題實況近拍——為什麼高壓水槍沖不掉？,已放 AI 生成圖
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/05.jpg,這一段的示意照——放著不管會怎樣？,待補
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/06.jpg,本篇工具平拍（全部擺在一起俯拍）——清除黑水痕要準備什麼？,已放品牌現有素材（可換實拍）
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/07.jpg,步驟 1：先洗車、擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/08.jpg,步驟 2：找陰涼處，車身不要燙 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/09.jpg,步驟 3：美容蠟擠在海綿上，畫圓擦黑痕 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/10.jpg,步驟 4：等它霧化，再擦亮 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/11.jpg,步驟 5：順手清接縫 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/12.jpg,步驟 6：補一層保護 的操作畫面（手部近拍）,已放 AI 生成圖
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/13.jpg,美容蠟擦過一半、另一半還有黑痕的對比,待補
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/14.jpg,不同狀況並排對照（輕微／中等／嚴重）——黑水痕、水痕、鐵粉怎麼分辨？,已放 AI 生成圖
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/15.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/16.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+paint,white-car-black-streaks,白車下雨後一條條黑水痕（黑刁底）怎麼清？原因、清除與預防,public/images/paint/white-car-black-streaks/17.jpg,平常預防做法的情境照——怎麼預防黑水痕？,待補
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/01.jpg,問題實況近拍——電鍍飾條為什麼會霧掉？,已放 AI 生成圖
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/02.jpg,車窗電鍍飾條霧化與白點的近拍,待補
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/04.jpg,步驟 1：先沖水，把灰塵沖掉 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/05.jpg,步驟 2：清潔劑噴在布上，輕擦 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/06.jpg,步驟 3：濕布擦掉殘留 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/07.jpg,步驟 4：馬上擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/08.jpg,步驟 5：檢查還有沒有白點 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/09.jpg,步驟 6：噴一層撥水鍍膜 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/10.jpg,問題實況近拍——為什麼不要用研磨劑、鋼刷？,已放 AI 生成圖
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/11.jpg,這一段的示意照——車上的亮面飾條，不一定都是電鍍,待補
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/12.jpg,容易出問題的位置標示（全車或局部標註）——常見的電鍍飾條位置,待補
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/13.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/14.jpg,不同情況／材質對照照——不同狀況的處理時機,已放 AI 生成圖
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/15.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：車窗下緣飾條的白點,已放 AI 生成圖
+trim,chrome-trim,電鍍飾條霧霧的、有白點怎麼處理？鍍鉻飾條清潔與保護,public/images/trim/chrome-trim/16.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/01.jpg,問題實況近拍——黑色塑料為什麼會發白？,已放 AI 生成圖
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/02.jpg,保桿下緣白化處的近拍，以及同一位置還原後的實拍,待補
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/03.jpg,不同情況／材質對照照——塑料白化的處理方法比較,已放 AI 生成圖
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/04.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備的工具,已放品牌現有素材（可換實拍）
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/05.jpg,步驟 1：徹底清潔 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/06.jpg,步驟 2：完全擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/07.jpg,步驟 3：找不顯眼處先試 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/08.jpg,步驟 4：一小區一小區擦上 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/09.jpg,步驟 5：嚴重處疊第二層 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/10.jpg,步驟 6：擦掉多的，讓它乾 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/11.jpg,用帶柄海綿一小區一小區擦的手部畫面,待補
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/12.jpg,問題實況近拍——為什麼擦完很快又白回來？,已放 AI 生成圖
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/13.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查有沒有做好？,待補
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/14.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+trim,faded-plastic-restore,保險桿、飾條白化怎麼救？黑色塑料發白原因與還原完整教學,public/images/trim/faded-plastic-restore/15.jpg,平常預防做法的情境照——怎麼預防白化？,待補
+trim,heat-gun,用熱風槍吹白化的塑料會變黑？原理、風險與比較安全的做法,public/images/trim/heat-gun/01.jpg,問題實況近拍——熱風槍為什麼能讓塑料變黑？,已放 AI 生成圖
+trim,heat-gun,用熱風槍吹白化的塑料會變黑？原理、風險與比較安全的做法,public/images/trim/heat-gun/02.jpg,問題實況近拍——為什麼效果不持久？,已放 AI 生成圖
+trim,heat-gun,用熱風槍吹白化的塑料會變黑？原理、風險與比較安全的做法,public/images/trim/heat-gun/03.jpg,熱風槍吹過頭、塑料起泡變形的範例,待補
+trim,heat-gun,用熱風槍吹白化的塑料會變黑？原理、風險與比較安全的做法,public/images/trim/heat-gun/04.jpg,不同情況／材質對照照——比較安全的做法：塑料還原劑,已放 AI 生成圖
+trim,heat-gun,用熱風槍吹白化的塑料會變黑？原理、風險與比較安全的做法,public/images/trim/heat-gun/05.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+trim,heat-gun,用熱風槍吹白化的塑料會變黑？原理、風險與比較安全的做法,public/images/trim/heat-gun/06.jpg,這一段的示意照——還原步驟,待補
+trim,heat-gun,用熱風槍吹白化的塑料會變黑？原理、風險與比較安全的做法,public/images/trim/heat-gun/07.jpg,問題實況近拍——為什麼網路影片看起來效果這麼好？,已放 AI 生成圖
+trim,heat-gun,用熱風槍吹白化的塑料會變黑？原理、風險與比較安全的做法,public/images/trim/heat-gun/08.jpg,這一段的示意照——已經用熱風槍吹過的塑料，還能用還原劑嗎？,待補
+trim,heat-gun,用熱風槍吹白化的塑料會變黑？原理、風險與比較安全的做法,public/images/trim/heat-gun/09.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼判斷效果？,待補
+trim,heat-gun,用熱風槍吹白化的塑料會變黑？原理、風險與比較安全的做法,public/images/trim/heat-gun/10.jpg,這一段的示意照——如果真的要用熱風槍,待補
+trim,heat-gun,用熱風槍吹白化的塑料會變黑？原理、風險與比較安全的做法,public/images/trim/heat-gun/11.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：被熱風槍吹過的二手車,已放品牌現有素材（可換實拍）
+trim,heat-gun,用熱風槍吹白化的塑料會變黑？原理、風險與比較安全的做法,public/images/trim/heat-gun/12.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/01.jpg,問題實況近拍——新車的黑色塑料為什麼也會白？,已放 AI 生成圖
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/02.jpg,新車保險桿下緣塑料的深黑狀態近拍,待補
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/04.jpg,步驟 1：洗車後趁乾淨做 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/05.jpg,步驟 2：確認塑料是乾的 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/06.jpg,步驟 3：海綿薄擦一層 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/07.jpg,步驟 4：擦掉多的 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/08.jpg,步驟 5：固定時間補 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/09.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——新車保養常見錯誤,待補
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/10.jpg,平常預防做法的情境照——新車做鍍膜，塑料還要保養嗎？,待補
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/11.jpg,不同情況／材質對照照——不同用車環境的新車保養重點,已放 AI 生成圖
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/12.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——新車塑料保養做完怎麼檢查？,待補
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/13.jpg,容易出問題的位置標示（全車或局部標註）——新車還有哪些地方可以一起做預防？,待補
+trim,new-car-trim-care,新車黑色塑料要保養嗎？趁還沒白化先做的預防保養,public/images/trim/new-car-trim-care/14.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：交車後第一個月,已放 AI 生成圖
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/01.jpg,問題實況近拍——膠條為什麼會發白、變乾？,已放 AI 生成圖
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/02.jpg,車門膠條發白變乾的近拍，與保養後的對比,待補
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/04.jpg,步驟 1：打開車門、車窗 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/05.jpg,步驟 2：清潔劑噴在布上擦 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/06.jpg,步驟 3：溝槽用細刷 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/07.jpg,步驟 4：徹底擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/08.jpg,步驟 5：保養品噴在海綿上，薄擦一層 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/09.jpg,步驟 6：多的擦掉、等乾再關門 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/10.jpg,平常預防做法的情境照——膠條保養能改善什麼？,待補
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/11.jpg,這一段的示意照——車上有哪些膠條？各自要注意什麼,待補
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/12.jpg,平常預防做法的情境照——膠條保養品擦到玻璃怎麼辦？,待補
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/13.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/14.jpg,不同狀況並排對照（輕微／中等／嚴重）——怎麼判斷膠條是不是在漏水？,已放 AI 生成圖
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/15.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：關門會吱吱叫的車門,已放 AI 生成圖
+trim,rubber-seals,車門膠條、窗框橡膠變白、乾乾的怎麼保養？,public/images/trim/rubber-seals/16.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/01.jpg,同一片保桿左半擦油性輪胎油、右半擦塑料還原劑，一週後的對比,待補
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/02.jpg,這一段的示意照——什麼時候可以共用？,待補
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/04.jpg,步驟 1：先洗輪胎和輪圈 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/05.jpg,步驟 2：清塑料 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/06.jpg,步驟 3：全部擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/07.jpg,步驟 4：塑料上還原劑 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/08.jpg,步驟 5：輪胎上鍍膜 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/09.jpg,步驟 6：等乾了再開車 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/10.jpg,不同狀況並排對照（輕微／中等／嚴重）——不同部位該用哪一種？,已放 AI 生成圖
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/11.jpg,不同狀況並排對照（輕微／中等／嚴重）——怎麼分辨自己手上的輪胎產品是油性還是水性？,已放 AI 生成圖
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/12.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——擦完怎麼檢查有沒有擦對？,待補
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/13.jpg,這一段的示意照——已經擦了油性輪胎油在塑料上，怎麼救？,待補
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/14.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：一次把輪胎和保險桿一起顧好,已放 AI 生成圖
+trim,tire-shine-vs-restorer,輪胎油可以擦塑料嗎？輪胎鍍膜和塑料還原劑差在哪,public/images/trim/tire-shine-vs-restorer/15.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/01.jpg,問題實況近拍——為什麼蠟沾到塑料會變白？,已放 AI 生成圖
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/02.jpg,保險桿黑色塑料邊緣卡蠟的白痕近拍,待補
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/04.jpg,步驟 1：先用水沖或濕布擦 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/05.jpg,步驟 2：噴萬用清潔劑，停留一下 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/06.jpg,步驟 3：軟刷順著紋路刷 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/07.jpg,步驟 4：濕布擦掉、檢查 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/08.jpg,步驟 5：頑固的用橡皮擦 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/09.jpg,步驟 6：擦乾後補一層還原劑 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/10.jpg,平常預防做法的情境照——下次打蠟怎麼避免？,待補
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/11.jpg,不同情況／材質對照照——不同蠟、不同塑料，清起來難度不同,已放 AI 生成圖
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/12.jpg,容易出問題的位置標示（全車或局部標註）——常沾到蠟的位置,待補
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/13.jpg,這一段的示意照——遮蔽膠帶怎麼貼才有用？,待補
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/14.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/15.jpg,這一段的示意照——如果是車美容店留下的蠟漬,待補
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/16.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：第一次自己打蠟留下的白痕,已放 AI 生成圖
+trim,wax-on-trim,打蠟沾到黑色塑料留下白痕怎麼清？保桿飾條蠟漬去除法,public/images/trim/wax-on-trim/17.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/01.jpg,輪拱內側與葉子板下緣卡滿乾泥的畫面,待補
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/02.jpg,這一段的示意照——清潔順序很重要,待補
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/04.jpg,步驟 1：先沖大塊泥沙 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/05.jpg,步驟 2：噴萬用清潔劑 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/06.jpg,步驟 3：輪拱內側用長柄刷 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/07.jpg,步驟 4：下緣塑料用軟刷順著紋路刷 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/08.jpg,步驟 5：沖水、檢查柏油點 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/09.jpg,步驟 6：擦乾後補一層還原劑 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/10.jpg,不同情況／材質對照照——不同髒汙的處理差別,已放 AI 生成圖
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/11.jpg,這一段的示意照——輪拱內襯是塑料還是毛氈？,待補
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/12.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/13.jpg,這一段的示意照——卡在輪拱裡的東西也要清,待補
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/14.jpg,這一段的示意照——跑山路、雨天後的處理順序,待補
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/15.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：雨天山路之後,已放 AI 生成圖
+trim,wheel-arch-mud,輪拱、葉子板黑色塑料卡泥巴汙垢怎麼清？下緣塑料清潔法,public/images/trim/wheel-arch-mud/16.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/01.jpg,這一段的示意照——先理解：塑料白化是持續在發生的事,待補
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/02.jpg,同一片保桿擦完當天、兩週後、補擦後的三張對比,待補
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/04.jpg,步驟 1：第一次做，要清得特別乾淨 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/05.jpg,步驟 2：等塑料完全乾 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/06.jpg,步驟 3：第一層薄擦、等吸收 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/07.jpg,步驟 4：嚴重處疊第二層 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/08.jpg,步驟 5：把多的擦掉 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/09.jpg,步驟 6：之後洗車時順手補 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/10.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——自我檢查：你的白回來是哪一種？,待補
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/11.jpg,不同情況／材質對照照——補擦和第一次還原有什麼不同？,已放 AI 生成圖
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/12.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼判斷效果好不好？,待補
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/13.jpg,這一段的示意照——做一份自己的補擦紀錄,待補
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/14.jpg,這一段的示意照——洗車方式也會影響,待補
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/15.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：從每兩個月一次改成每兩週一次,已放品牌現有素材（可換實拍）
+trim,whitening-comes-back,塑料還原劑擦完又白回來？多久擦一次、怎麼擦比較持久,public/images/trim/whitening-comes-back/16.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/01.jpg,問題實況近拍——為什麼這三個地方最早發白？,已放 AI 生成圖
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/02.jpg,雨刷蓋板發白的近拍，與還原後同位置的對比,待補
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/04.jpg,步驟 1：停在陰涼處，等塑料降溫 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/05.jpg,步驟 2：清格柵和紋路 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/06.jpg,步驟 3：徹底擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/07.jpg,步驟 4：貼遮蔽、先小面積試 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/08.jpg,步驟 5：一小區一小區擦上 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/09.jpg,步驟 6：嚴重處上第二層、擦掉多的 的操作畫面（手部近拍）,已放 AI 生成圖
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/10.jpg,這一段的示意照——擦到玻璃或車漆上怎麼辦？,待補
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/11.jpg,容易出問題的位置標示（全車或局部標註）——不同部位的細部技巧,待補
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/12.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查有沒有做好？,待補
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/13.jpg,這一段的示意照——雨刷蓋板的排水孔也要顧,待補
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/14.jpg,這一段的示意照——什麼時候要換件？,待補
+trim,wiper-cowl-mirror,雨刷蓋板、後照鏡殼、水箱罩發白是什麼原因？要怎麼救,public/images/trim/wiper-cowl-mirror/15.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/01.jpg,問題實況近拍——煞車粉是什麼？,已放 AI 生成圖
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/02.jpg,問題實況近拍——為什麼洗車精洗不掉？,已放 AI 生成圖
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/03.jpg,前輪輪圈布滿黑色煞車粉的近拍,待補
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/04.jpg,本篇工具平拍（全部擺在一起俯拍）——洗輪圈要準備什麼？,已放品牌現有素材（可換實拍）
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/05.jpg,步驟 1：停車後等輪圈冷卻 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/06.jpg,步驟 2：先洗輪圈，再洗車身 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/07.jpg,步驟 3：清水先沖一遍 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/08.jpg,步驟 4：噴輪圈清潔劑，靜置 30 秒到 1 分鐘 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/09.jpg,步驟 5：用刷子刷洗 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/10.jpg,步驟 6：大量清水沖乾淨 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/11.jpg,步驟 7：用輪圈專用的布擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/12.jpg,噴上輪圈清潔劑後用包膠刷刷洗輪輻的畫面,待補
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/13.jpg,這一段的示意照——鐵粉去除：看到鏽色小點再做,待補
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/14.jpg,不同情況／材質對照照——不同材質的輪圈要注意什麼？,已放 AI 生成圖
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/15.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/16.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+wheels,brake-dust,輪圈黑黑的洗不掉？煞車粉是什麼、怎麼洗乾淨的完整教學,public/images/wheels/brake-dust/17.jpg,不同情況／材質對照照——怎麼讓輪圈比較好洗？,已放 AI 生成圖
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/01.jpg,問題實況近拍——為什麼噴了會變色？,已放 AI 生成圖
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/02.jpg,問題實況近拍——鐵粉從哪裡來？,已放 AI 生成圖
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/03.jpg,問題實況近拍——為什麼洗車洗不掉？,已放 AI 生成圖
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/04.jpg,鐵粉去除劑噴在輪圈上，紫紅色流下的過程,待補
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/05.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/06.jpg,步驟 1：等輪圈冷卻 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/07.jpg,步驟 2：先沖水 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/08.jpg,步驟 3：搖勻後均勻噴上 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/09.jpg,步驟 4：靜置 30 秒到 2 分鐘 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/10.jpg,步驟 5：用刷子輕刷 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/11.jpg,步驟 6：徹底沖乾淨 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/12.jpg,不同情況／材質對照照——哪些情況不能用？,已放 AI 生成圖
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/13.jpg,容易出問題的位置標示（全車或局部標註）——不同位置的鐵粉量，差很多,待補
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/14.jpg,這一段的示意照——變色程度怎麼解讀？,待補
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/15.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/16.jpg,這一段的示意照——使用時的安全提醒,待補
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/17.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：第一次用鐵粉去除劑,已放品牌現有素材（可換實拍）
+wheels,iron-fallout-color,鐵粉去除劑噴了會變色是什麼？鐵粉從哪來、怎麼清,public/images/wheels/iron-fallout-color/18.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+wheels,sidewall-cracks,輪胎側壁有細紋、龜裂，擦輪胎油有用嗎？什麼時候該換胎,public/images/wheels/sidewall-cracks/01.jpg,問題實況近拍——側壁為什麼會出現細紋？,已放 AI 生成圖
+wheels,sidewall-cracks,輪胎側壁有細紋、龜裂，擦輪胎油有用嗎？什麼時候該換胎,public/images/wheels/sidewall-cracks/02.jpg,輪胎側壁表面細紋與嚴重龜裂的對照近拍,待補
+wheels,sidewall-cracks,輪胎側壁有細紋、龜裂，擦輪胎油有用嗎？什麼時候該換胎,public/images/wheels/sidewall-cracks/03.jpg,這一段的示意照——輪胎鍍膜能做到什麼？,待補
+wheels,sidewall-cracks,輪胎側壁有細紋、龜裂，擦輪胎油有用嗎？什麼時候該換胎,public/images/wheels/sidewall-cracks/04.jpg,本篇工具平拍（全部擺在一起俯拍）——日常保養要準備什麼？,已放品牌現有素材（可換實拍）
+wheels,sidewall-cracks,輪胎側壁有細紋、龜裂，擦輪胎油有用嗎？什麼時候該換胎,public/images/wheels/sidewall-cracks/05.jpg,平常預防做法的情境照——保養步驟,待補
+wheels,sidewall-cracks,輪胎側壁有細紋、龜裂，擦輪胎油有用嗎？什麼時候該換胎,public/images/wheels/sidewall-cracks/06.jpg,平常預防做法的情境照——延緩輪胎老化的習慣,待補
+wheels,sidewall-cracks,輪胎側壁有細紋、龜裂，擦輪胎油有用嗎？什麼時候該換胎,public/images/wheels/sidewall-cracks/07.jpg,這一段的示意照——怎麼看輪胎的生產年份？,待補
+wheels,sidewall-cracks,輪胎側壁有細紋、龜裂，擦輪胎油有用嗎？什麼時候該換胎,public/images/wheels/sidewall-cracks/08.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——除了龜裂，還要一起檢查什麼？,待補
+wheels,sidewall-cracks,輪胎側壁有細紋、龜裂，擦輪胎油有用嗎？什麼時候該換胎,public/images/wheels/sidewall-cracks/09.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——保養做完怎麼檢查？,待補
+wheels,sidewall-cracks,輪胎側壁有細紋、龜裂，擦輪胎油有用嗎？什麼時候該換胎,public/images/wheels/sidewall-cracks/10.jpg,不同情況／材質對照照——不同停車與使用狀況的建議,已放 AI 生成圖
+wheels,sidewall-cracks,輪胎側壁有細紋、龜裂，擦輪胎油有用嗎？什麼時候該換胎,public/images/wheels/sidewall-cracks/11.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：保養時發現側壁細紋,已放 AI 生成圖
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/01.jpg,問題實況近拍——輪胎為什麼會變咖啡色？,已放 AI 生成圖
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/02.jpg,問題實況近拍——為什麼用水沖不掉？,已放 AI 生成圖
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/03.jpg,輪胎側壁咖啡色與刷乾淨擦完鍍膜後的對比,待補
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/04.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/05.jpg,步驟 1：等輪胎冷卻，先沖水 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/06.jpg,步驟 2：清潔劑噴在側壁 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/07.jpg,步驟 3：刷到泡沫變白 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/08.jpg,步驟 4：沖水、完全擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/09.jpg,步驟 5：噴在海綿上，均勻擦一層 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/10.jpg,步驟 6：等乾了再上路 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/11.jpg,這一段的示意照——怎麼讓它不要那麼快又變咖啡色？,待補
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/12.jpg,不同情況／材質對照照——不同狀況的咖啡色，處理方式略有不同,已放 AI 生成圖
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/13.jpg,這一段的示意照——刷輪胎的小技巧,待補
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/14.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/15.jpg,這一段的示意照——輪胎黑了，輪圈也要乾淨,待補
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/16.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：停了一個月的車,已放品牌現有素材（可換實拍）
+wheels,tire-browning,輪胎變咖啡色、泛黃怎麼辦？讓輪胎變回黑色的做法,public/images/wheels/tire-browning/17.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/01.jpg,這一段的示意照——最省事的節奏：每次洗完車順手補,待補
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/02.jpg,同一顆輪胎擦一層與兩層的光澤對比,待補
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/04.jpg,步驟 1：刷到泡沫變白 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/05.jpg,步驟 2：沖水、完全擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/06.jpg,步驟 3：噴在海綿上 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/07.jpg,步驟 4：一小段一小段擦 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/08.jpg,步驟 5：等乾、決定要不要第二層 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/09.jpg,步驟 6：乾了再上路 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/10.jpg,問題實況近拍——為什麼會一塊亮一塊霧？,已放 AI 生成圖
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/11.jpg,不同情況／材質對照照——不同輪胎狀況的擦法調整,已放 AI 生成圖
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/12.jpg,不同情況／材質對照照——季節與天氣的影響,已放 AI 生成圖
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/13.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/14.jpg,這一段的示意照——前輪的小技巧,待補
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/15.jpg,這一段的示意照——產品用量怎麼抓？,待補
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/16.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：每兩週洗一次車的補擦節奏,已放品牌現有素材（可換實拍）
+wheels,tire-coating-how-often,輪胎鍍膜多久擦一次？要擦幾層才會黑得均勻,public/images/wheels/tire-coating-how-often/17.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/01.jpg,不同情況／材質對照照——油性和水性差在哪？,已放 AI 生成圖
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/02.jpg,這一段的示意照——輪胎油會傷輪胎嗎？,待補
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/03.jpg,油性輪胎油甩到葉子板下緣的黑點近拍,待補
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/04.jpg,不同情況／材質對照照——怎麼選？,已放 AI 生成圖
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/05.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/06.jpg,步驟 1：先把輪胎刷乾淨 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/07.jpg,步驟 2：沖水、完全擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/08.jpg,步驟 3：噴在海綿上，不要直接噴輪胎 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/09.jpg,步驟 4：均勻擦一層 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/10.jpg,步驟 5：擦掉多的 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/11.jpg,步驟 6：等乾了再開車 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/12.jpg,不同情況／材質對照照——依你的用車情況選擇,已放 AI 生成圖
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/13.jpg,這一段的示意照——油性換水性要注意什麼？,待補
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/14.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——擦完怎麼檢查？,待補
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/15.jpg,這一段的示意照——甩到車身的黑點怎麼清？,待補
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/16.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：從油性換成水性的第一次,已放品牌現有素材（可換實拍）
+wheels,tire-shine-oil-vs-water,輪胎油會傷輪胎嗎？油性和水性輪胎保養怎麼選,public/images/wheels/tire-shine-oil-vs-water/17.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/01.jpg,問題實況近拍——為什麼要先洗輪圈？,已放 AI 生成圖
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/02.jpg,先洗輪圈時，黑色髒水往下流、不濺到洗好車身的示範,待補
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/03.jpg,本篇工具平拍（全部擺在一起俯拍）——工具一定要分開,已放品牌現有素材（可換實拍）
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/04.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/05.jpg,步驟 1：等輪圈冷卻 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/06.jpg,步驟 2：一次處理一個輪子 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/07.jpg,步驟 3：先沖水 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/08.jpg,步驟 4：噴清潔劑、靜置 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/09.jpg,步驟 5：刷洗 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/10.jpg,步驟 6：徹底沖乾淨 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/11.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查洗得好不好？,待補
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/12.jpg,本篇工具平拍（全部擺在一起俯拍）——洗完的工具也要照順序收,已放品牌現有素材（可換實拍）
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/13.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：週末早上的洗車流程,已放 AI 生成圖
+wheels,wash-wheels-first,洗車要先洗輪圈還是車身？正確洗車順序一次看懂,public/images/wheels/wash-wheels-first/14.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/01.jpg,問題實況近拍——刷輪圈為什麼會刮傷？,已放 AI 生成圖
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/02.jpg,寬面刷、細長刷、輪胎刷三支並排，以及各自刷的位置,待補
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/03.jpg,這一段的示意照——挑刷子的 4 個重點,待補
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/04.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/05.jpg,步驟 1：先沖水 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/06.jpg,步驟 2：讓清潔劑先作用 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/07.jpg,步驟 3：刷子先沾水 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/08.jpg,步驟 4：由內而外、由難到易 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/09.jpg,步驟 5：力道輕、讓刷毛做事 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/10.jpg,步驟 6：刷輪胎換刷子 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/11.jpg,平常預防做法的情境照——刷子用完怎麼保養？,待補
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/12.jpg,不同情況／材質對照照——不同輪圈造型怎麼搭配刷子,已放 AI 生成圖
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/13.jpg,本篇工具平拍（全部擺在一起俯拍）——刷子之外的輔助工具,已放品牌現有素材（可換實拍）
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/14.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查有沒有刷到、有沒有刮傷？,待補
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/15.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：五輻鋁圈的刷法,已放 AI 生成圖
+wheels,wheel-brush,輪圈刷怎麼選？刷輪圈不刮傷的工具與手法,public/images/wheels/wheel-brush/16.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+wheels,wheel-cleaning-frequency,輪圈多久洗一次？平常怎麼維持輪圈乾淨,public/images/wheels/wheel-cleaning-frequency/01.jpg,問題實況近拍——為什麼不能放很久才洗？,已放 AI 生成圖
+wheels,wheel-cleaning-frequency,輪圈多久洗一次？平常怎麼維持輪圈乾淨,public/images/wheels/wheel-cleaning-frequency/02.jpg,同一台車前輪與後輪煞車粉量的對比,待補
+wheels,wheel-cleaning-frequency,輪圈多久洗一次？平常怎麼維持輪圈乾淨,public/images/wheels/wheel-cleaning-frequency/03.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+wheels,wheel-cleaning-frequency,輪圈多久洗一次？平常怎麼維持輪圈乾淨,public/images/wheels/wheel-cleaning-frequency/04.jpg,平常預防做法的情境照——一次完整的輪圈保養流程,待補
+wheels,wheel-cleaning-frequency,輪圈多久洗一次？平常怎麼維持輪圈乾淨,public/images/wheels/wheel-cleaning-frequency/05.jpg,平常預防做法的情境照——平常維持乾淨的 5 個習慣,待補
+wheels,wheel-cleaning-frequency,輪圈多久洗一次？平常怎麼維持輪圈乾淨,public/images/wheels/wheel-cleaning-frequency/06.jpg,不同狀況並排對照（輕微／中等／嚴重）——怎麼判斷自己的輪圈該洗了？,已放 AI 生成圖
+wheels,wheel-cleaning-frequency,輪圈多久洗一次？平常怎麼維持輪圈乾淨,public/images/wheels/wheel-cleaning-frequency/07.jpg,平常預防做法的情境照——每年的輪圈保養行事曆,待補
+wheels,wheel-cleaning-frequency,輪圈多久洗一次？平常怎麼維持輪圈乾淨,public/images/wheels/wheel-cleaning-frequency/08.jpg,這一段的示意照——新手的第一次大清潔,待補
+wheels,wheel-cleaning-frequency,輪圈多久洗一次？平常怎麼維持輪圈乾淨,public/images/wheels/wheel-cleaning-frequency/09.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+wheels,wheel-cleaning-frequency,輪圈多久洗一次？平常怎麼維持輪圈乾淨,public/images/wheels/wheel-cleaning-frequency/10.jpg,問題實況近拍——為什麼前輪特別快髒？,已放 AI 生成圖
+wheels,wheel-cleaning-frequency,輪圈多久洗一次？平常怎麼維持輪圈乾淨,public/images/wheels/wheel-cleaning-frequency/11.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：市區通勤車的一個月,已放品牌現有素材（可換實拍）
+wheels,wheel-cleaning-frequency,輪圈多久洗一次？平常怎麼維持輪圈乾淨,public/images/wheels/wheel-cleaning-frequency/12.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/01.jpg,烤漆圈、切削圈、電鍍圈、霧面圈並排對照,待補
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/02.jpg,這一段的示意照——每種輪圈要注意什麼？,待補
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/03.jpg,這一段的示意照——哪些輪圈不要用鐵粉去除劑？,待補
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/04.jpg,本篇工具平拍（全部擺在一起俯拍）——要準備什麼？,已放品牌現有素材（可換實拍）
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/05.jpg,步驟 1：等輪圈冷卻、停在陰涼處 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/06.jpg,步驟 2：一次一個輪子，先沖水 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/07.jpg,步驟 3：噴輪圈清潔劑，靜置 30 秒到 1 分鐘 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/08.jpg,步驟 4：用軟刷刷洗 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/09.jpg,步驟 5：徹底沖水 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/10.jpg,步驟 6：擦乾 的操作畫面（手部近拍）,已放 AI 生成圖
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/11.jpg,不同情況／材質對照照——不同輪圈的特別狀況,已放 AI 生成圖
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/12.jpg,這一段的示意照——改裝輪圈、特殊塗裝要多問一句,待補
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/13.jpg,做完後的檢查方式示範（斜光／潑水／手摸）——做完怎麼檢查？,待補
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/14.jpg,不同情況／材質對照照——輪圈保護層的選擇,已放 AI 生成圖
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/15.jpg,實際案例處理前後對比（同角度、同光線）——實際例子：電鍍輪圈的洗法,已放 AI 生成圖
+wheels,wheel-types-care,鋁圈、烤漆圈、電鍍圈、鋼圈怎麼洗？不同輪圈清潔注意事項,public/images/wheels/wheel-types-care/16.jpg,錯誤做法 vs 正確做法對照（同一位置、左右並排）——最常見的錯誤做法,待補

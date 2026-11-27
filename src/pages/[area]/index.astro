@@ -1,0 +1,71 @@
+---
+// 分區頁：文章列表為主，組合與產品放在最下面
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import Img from '../../components/Img.astro';
+import { AREAS, type Area } from '../../data/areas';
+import { KITS } from '../../data/kits';
+import { productByCode } from '../../data/products';
+import { SITE, withUtm, fmt } from '../../data/site';
+import { abs } from '../../data/schema';
+
+export function getStaticPaths() {
+  return AREAS.map((area) => ({ params: { area: area.key }, props: { area } }));
+}
+interface Props { area: Area }
+const { area } = Astro.props;
+const articles = (await getCollection('articles'))
+  .filter((a) => a.data.area === area.key)
+  .sort((a, b) => b.data.updated.getTime() - a.data.updated.getTime());
+const products = area.products.map(productByCode);
+const kits = KITS.filter((k) => k.areas.includes(area.key));
+const path = `/${area.key}/`;
+const schema = [
+  {
+    '@type': 'CollectionPage',
+    name: area.headline,
+    description: area.intro,
+    url: abs(Astro.site, path),
+    hasPart: articles.map((a) => ({ '@type': 'Article', headline: a.data.title, url: abs(Astro.site, `/${a.data.area}/${a.data.slug}/`) })),
+  },
+];
+const kit = KITS.find((k) => k.slug === area.kit)!;
+---
+<Base title={area.headline} description={area.intro.slice(0, 110)} schema={schema}
+  crumbs={[{ name: '首頁', path: '/' }, { name: area.name, path }]}
+  sticky={{ href: kit.shopUrl, label: `看${kit.name}`, campaign: area.key, content: 'area' }}>
+  <main class="wrap">
+    <header class="area-head">
+      <h1>{area.headline}</h1>
+      <p class="lead">{area.intro}</p>
+      <Img base={`areas/${area.key}`} alt={area.headline} label={area.name} tone={area.key} ratio="wide" eager />
+    </header>
+
+    <h2 style="margin-top:28px">{area.name}問題解答（{articles.length} 篇）</h2>
+    {articles.length > 0 ? (
+      <PostList items={articles} />
+    ) : (
+      <div class="empty">這個分區的文章整理中。急著處理的話，可以先看 <a href="/kits/">懶人組合</a>，或 <a href={withUtm(SITE.links.line, area.key, 'area_empty_line')} data-cta="area_empty_line">LINE 問老闆</a>。</div>
+    )}
+
+    <h2>{area.name}懶人組合</h2>
+    <div class="grid">
+      {kits.map((k) => (
+        <a class="card" href={`/kits/${k.slug}/`}>
+          <span class="code">{fmt(k.price)}</span>
+          <span class="t">{k.name}</span>
+          <span class="d">{k.situation}</span>
+        </a>
+      ))}
+    </div>
+
+    <h2>{area.name}會用到的產品</h2>
+    <p class="note">依「先清、再護」的順序排列。</p>
+    <ul class="list-links">
+      {products.map((p) => (
+        <li><a href={`/products/${p.slug}/`}><span class="code">{p.code}</span> {p.name}｜{p.step}<span class="d">{p.short}</span></a></li>
+      ))}
+    </ul>
+  </main>
+</Base>

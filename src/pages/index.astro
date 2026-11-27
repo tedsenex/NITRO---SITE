@@ -1,0 +1,67 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PostList from '../components/PostList.astro';
+import { AREAS } from '../data/areas';
+import Img from '../components/Img.astro';
+import { KITS } from '../data/kits';
+import { SITE, withUtm, fmt } from '../data/site';
+
+const all = (await getCollection('articles')).sort((a, b) => b.data.updated.getTime() - a.data.updated.getTime());
+// 首頁每區取 2 篇，讓五個分區都露出
+const articles = AREAS.flatMap((ar) => all.filter((a) => a.data.area === ar.key).slice(0, 2));
+---
+<Base title={SITE.tagline} description={SITE.description}>
+  <main class="wrap-wide">
+    <section class="hero">
+      <h1>車子哪裡怪怪的，<br /><em>這裡第一句就給答案。</em></h1>
+      <p>雨天看不清、皮椅變硬、保桿發白、輪胎變色。一般車主最常遇到的保養問題，曬車男孩主理人一題一題寫清楚：為什麼、怎麼做、要準備什麼。</p>
+      <div class="btn-row" style="margin-top:18px">
+        <a class="btn" href="#areas">找我的問題</a>
+        <a class="btn ghost" href="/kits/">直接看懶人組合</a>
+      </div>
+    </section>
+
+    <section id="areas">
+      <div class="section-title"><h2>依部位找</h2></div>
+      <div class="grid areas">
+        {AREAS.map((a) => (
+          <a class="card card-img" href={`/${a.key}/`}>
+            <Img base={`areas/${a.key}`} alt={a.headline} label={a.name} tone={a.key} />
+            <span class="code">{a.name}</span>
+            <span class="t">{a.headline.split('：')[1]}</span>
+            <span class="d">{a.intro.split('。')[0]}。</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title"><h2>最新解答</h2><span class="note">共 {all.length} 篇，依部位看更多</span></div>
+      <PostList items={articles} showArea />
+    </section>
+
+    <section>
+      <div class="section-title"><h2>不想研究，直接照情境挑</h2><a href="/kits/">全部組合</a></div>
+      <div class="grid">
+        {KITS.slice(0, 4).map((k) => (
+          <a class="card card-img" href={`/kits/${k.slug}/`}>
+            <Img base={`kits/${k.slug}`} alt={k.name} label={k.name} />
+            <span class="code">{fmt(k.price)}</span>
+            <span class="t">{k.situation}</span>
+            <span class="d">{k.name}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="author" style="margin-top:44px">
+      <div class="avatar" aria-hidden="true">N</div>
+      <div>
+        <p><strong>為什麼是我們來寫</strong></p>
+        <p>NITRO 曬車男孩是台灣製造的車用保養品牌，產品只做「先清、再護」兩步，目標是 5 分鐘做完。這個網站把客服每天被問的問題整理成解答，答案先講，產品放後面。</p>
+        <p><a href="/about/">關於我們</a>　<a href={withUtm(SITE.links.shop, 'home', 'home_about')} data-cta="home_about">逛購物站</a></p>
+      </div>
+    </section>
+  </main>
+</Base>

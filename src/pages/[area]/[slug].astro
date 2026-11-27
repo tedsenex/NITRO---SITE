@@ -1,0 +1,153 @@
+---
+// 問題文章模板（SEO 長文版）
+// 順序：H1 → 更新日／閱讀時間 → 直接講答案 → 重點整理 → 目錄 → 內文（Markdown H2/H3）
+//       → 懶人做法（唯一一次產品推薦）→ FAQ → 相關文章 → 參考資料 → 作者
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import KitCard from '../../components/KitCard.astro';
+import ProductCta from '../../components/ProductCta.astro';
+import PhotoTodo from '../../components/PhotoTodo.astro';
+import Cover from '../../components/Cover.astro';
+import PostList from '../../components/PostList.astro';
+import { coverOf } from '../../data/images';
+import AuthorBox from '../../components/AuthorBox.astro';
+import Faq from '../../components/Faq.astro';
+import { areaByKey } from '../../data/areas';
+import { kitBySlug } from '../../data/kits';
+import { productByCode } from '../../data/products';
+import { SITE } from '../../data/site';
+import { article, faqPage } from '../../data/schema';
+
+export async function getStaticPaths() {
+  const all = await getCollection('articles');
+  return all.map((entry) => ({ params: { area: entry.data.area, slug: entry.data.slug }, props: { entry, all } }));
+}
+
+interface Props { entry: CollectionEntry<'articles'>; all: CollectionEntry<'articles'>[] }
+const { entry, all } = Astro.props;
+const d = entry.data;
+const area = areaByKey(d.area);
+const kit = d.kit ? kitBySlug(d.kit) : null;
+const single = d.buy ? productByCode(d.buy) : null;
+const stickyHref = kit ? kit.shopUrl : single!.shopUrl;
+const stickyLabel = kit ? `看${kit.name}` : `看 ${single!.code}`;
+const path = `/${d.area}/${d.slug}/`;
+const day = (x: Date) => x.toISOString().slice(0, 10);
+const cover = coverOf(d.area, d.slug);
+
+const { Content, headings } = await render(entry);
+const isLong = (entry.body ?? '').trim().length > 0;
+
+// 目錄：長文取 H2；舊版文章用固定段落
+const legacyToc = [
+  { slug: 'why', text: '為什麼會這樣' },
+  { slug: 'steps', text: d.stepsTitle },
+  { slug: 'mistakes', text: '最常做錯的地方' },
+  ...(d.compare ? [{ slug: 'compare', text: '幾種做法怎麼選' }] : []),
+];
+const toc = [
+  ...(isLong ? headings.filter((h) => h.depth === 2).map((h) => ({ slug: h.slug, text: h.text })) : legacyToc),
+  { slug: 'faq', text: '常見問題' },
+];
+
+// 閱讀時間：中文約每分鐘 450 字
+const textLen = (entry.body ?? '').length + d.why.join('').length + d.steps.map((s) => s.text).join('').length + d.faq.map((f) => f.q + f.a).join('').length;
+const minutes = Math.max(3, Math.round(textLen / 450));
+
+// 相關問題：先用手動指定的，再補同分區、最後跨分區，最多 4 篇
+const others = all.filter((x) => x.data.slug !== d.slug);
+const picked = [
+  ...d.related.map((s) => others.find((x) => x.data.slug === s)).filter(Boolean),
+  ...others.filter((x) => x.data.area === d.area),
+  ...others.filter((x) => x.data.area !== d.area),
+] as CollectionEntry<'articles'>[];
+const related = [...new Map(picked.map((x) => [x.data.slug, x])).values()].slice(0, 4);
+
+const schema = [
+  article(Astro.site, { title: d.title, description: d.description, path, published: d.published, updated: d.updated, image: cover }),
+  faqPage([{ q: d.title, a: d.answer }, ...d.faq]),
+];
+const crumbs = [
+  { name: '首頁', path: '/' },
+  { name: area.name, path: `/${area.key}/` },
+  { name: d.title, path },
+];
+---
+<Base title={d.title} description={d.description} schema={schema} crumbs={crumbs} ogType="article" image={cover}
+  sticky={{ href: stickyHref, label: stickyLabel, campaign: d.area, content: d.code }}>
+  {!SITE.showPhotoTodo && <style set:html=".photo-todo{display:none}" />}
+  <main class="wrap prose">
+    <article>
+      <h1>{d.title}</h1>
+      <p class="meta">更新於 <time datetime={day(d.updated)}>{day(d.updated)}</time>｜{SITE.author}｜閱讀約 {minutes} 分鐘</p>
+
+      <Cover area={d.area} slug={d.slug} alt={d.title} size="hero" eager />
+
+      <section class="answer" aria-label="簡答">
+        <span class="label">直接講答案</span>
+        <p>{d.answer}</p>
+      </section>
+
+      {d.keypoints.length > 0 && (
+        <section class="keypoints" aria-label="重點整理">
+          <strong>這篇你會知道</strong>
+          <ul>{d.keypoints.map((k) => <li>{k}</li>)}</ul>
+        </section>
+      )}
+
+      <nav class="toc" aria-label="目錄">
+        <strong>目錄</strong>
+        <ol>{toc.map((t) => <li><a href={`#${t.slug}`}>{t.text}</a></li>)}</ol>
+      </nav>
+
+      {isLong ? (
+        <div class="article-body"><Content /></div>
+      ) : (
+        <>
+          <h2 id="why">為什麼會這樣</h2>
+          {d.why.map((p) => <p>{p}</p>)}
+          {d.photos[0] && <PhotoTodo text={d.photos[0]} />}
+          <h2 id="steps">{d.stepsTitle}</h2>
+          <ol class="steps">{d.steps.map((s) => <li><strong>{s.name}</strong>{s.text}</li>)}</ol>
+          {d.photos[1] && <PhotoTodo text={d.photos[1]} />}
+          <h2 id="mistakes">最常做錯的地方</h2>
+          <ul class="mistakes">{d.mistakes.map((m) => <li><strong>{m.name}</strong><br />{m.text}</li>)}</ul>
+          {d.compare && (
+            <>
+              <h2 id="compare">幾種做法怎麼選</h2>
+              <div class="table-wrap"><table>
+                <caption>{d.compare.caption}</caption>
+                <thead><tr><th>做法</th><th>適合誰</th><th>要注意</th></tr></thead>
+                <tbody>{d.compare.rows.map((r) => <tr><td>{r.method}</td><td>{r.fit}</td><td>{r.note}</td></tr>)}</tbody>
+              </table></div>
+            </>
+          )}
+        </>
+      )}
+
+      {kit
+        ? <KitCard kit={d.kit!} campaign={d.area} content={`${d.code}_mid`} eyebrow="懶得自己湊工具？" />
+        : <ProductCta code={d.buy!} campaign={d.area} content={`${d.code}_mid`} eyebrow="懶得自己找產品？" />}
+
+      <div id="faq"><Faq items={d.faq} /></div>
+
+      {related.length > 0 && (
+        <>
+          <h2>你可能也會遇到</h2>
+          <PostList items={related} compact />
+        </>
+      )}
+
+      {d.sources.length > 0 && (
+        <>
+          <h2>參考資料</h2>
+          <ul class="note">
+            {d.sources.map((src) => <li><a href={src.url} rel="noopener nofollow">{src.title}</a></li>)}
+          </ul>
+        </>
+      )}
+
+      <AuthorBox campaign={d.area} content={d.code} />
+    </article>
+  </main>
+</Base>

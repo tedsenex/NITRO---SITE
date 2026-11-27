@@ -1,0 +1,40 @@
+---
+// 導購卡：答案框下方（top）、步驟後（mid）、分區頁、組合頁都用這一張
+import { kitBySlug, kitSinglesTotal } from '../data/kits';
+import { productByCode } from '../data/products';
+import { SITE, withUtm, fmt } from '../data/site';
+import Img from './Img.astro';
+
+interface Props {
+  kit: string;
+  campaign: string;     // 分區
+  content: string;      // 文章代碼_位置
+  eyebrow?: string;
+  compact?: boolean;
+}
+const { kit: slug, campaign, content, eyebrow = '最快的做法', compact = false } = Astro.props;
+const kit = kitBySlug(slug);
+const items = kit.items.map(productByCode);
+const singles = kitSinglesTotal(kit);
+const href = withUtm(kit.shopUrl, campaign, content);
+---
+<aside class="kit" aria-label={kit.name}>
+  <span class="eyebrow">{eyebrow}</span>
+  <div class="kit-media"><Img base={`kits/${kit.slug}`} alt={kit.name} label={kit.name} ratio="wide" /></div>
+  <h3>{kit.name}</h3>
+  {!compact && <p>{kit.intro}</p>}
+  <ul class="chips">
+    {items.map((p) => (
+      <li><a href={`/products/${p.slug}/`}><span class="code">{p.code}</span>{p.name.replace(/^進擊#\w+\s*/, '')}</a></li>
+    ))}
+  </ul>
+  <div class="price-row">
+    <span class="price">組合價 {fmt(kit.price)}</span>
+    {singles && <span class="price-note">單買加總 {fmt(singles)}</span>}
+  </div>
+  <p class="gifts">附贈：{kit.gifts}</p>
+  <div class="btn-row">
+    <a class="btn" href={href} data-cta={content} rel="noopener">看{kit.name}</a>
+    <span class="code-tip">第一次買輸入 <b>{SITE.newCustomerCode}</b> 有新客優惠</span>
+  </div>
+</aside>

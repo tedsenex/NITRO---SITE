@@ -1,0 +1,47 @@
+---
+
+import Img from '../../components/Img.astro';import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import KitCard from '../../components/KitCard.astro';
+import { KITS, type Kit } from '../../data/kits';
+import { productByCode } from '../../data/products';
+import { areaByKey } from '../../data/areas';
+import { kitList } from '../../data/schema';
+
+export function getStaticPaths() {
+  return KITS.map((k) => ({ params: { slug: k.slug }, props: { k } }));
+}
+interface Props { k: Kit }
+const { k } = Astro.props;
+const items = k.items.map(productByCode);
+const path = `/kits/${k.slug}/`;
+const articles = (await getCollection('articles')).filter((a) => a.data.kit === k.slug || k.areas.includes(a.data.area));
+---
+<Base title={`${k.situation}：${k.name}`} description={`${k.situation}？${k.intro}`.slice(0, 115)} schema={[kitList(Astro.site, k, items)]}
+  crumbs={[{ name: '首頁', path: '/' }, { name: '懶人組合', path: '/kits/' }, { name: k.name, path }]}
+  sticky={{ href: k.shopUrl, label: `看${k.name}`, campaign: `kit_${k.slug}`, content: 'kit' }}>
+  <main class="wrap prose">
+    <h1>{k.situation}</h1>
+    <Img base={`kits/${k.slug}`} alt={k.name} label={k.name} ratio="wide" eager />
+    <section class="answer"><span class="label">直接講答案</span><p>{k.intro}</p></section>
+
+    <KitCard kit={k.slug} campaign={`kit_${k.slug}`} content="kit_top" eyebrow={k.areas.map((a) => areaByKey(a).name).join('＋')} />
+
+    <h2>照這個順序用</h2>
+    <ol class="steps">
+      {items.map((p) => (
+        <li><strong><a href={`/products/${p.slug}/`}>{p.code} {p.name}</a>｜{p.step}</strong>{p.short}。{p.steps[0]}</li>
+      ))}
+    </ol>
+
+    {articles.length > 0 && (
+      <>
+        <h2>這組在解決的問題</h2>
+        <ul class="list-links">
+          {articles.map((a) => <li><a href={`/${a.data.area}/${a.data.slug}/`}>{a.data.title}</a></li>)}
+        </ul>
+      </>
+    )}
+    <p class="note" style="margin-top:28px">價格、贈品與免運條件以購物站當下顯示為準。</p>
+  </main>
+</Base>

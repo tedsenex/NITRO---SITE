@@ -1,0 +1,18 @@
+---
+// 通用圖片位：public/images/<base>.jpg（.jpeg/.png/.webp）有就放圖，沒有就放品牌色塊
+// 預覽模式（SHOW_PHOTO_TODO）會在色塊上標出要放的檔名
+import { findImage } from '../data/images';
+import { SITE } from '../data/site';
+
+interface Props { base: string; alt: string; label: string; tone?: string; ratio?: 'wide' | 'card' | 'square'; eager?: boolean }
+const { base, alt, label, tone = 'default', ratio = 'card', eager = false } = Astro.props;
+const src = findImage(base);
+---
+{src ? (
+  <img class={`img img-${ratio}`} src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+) : (
+  <div class={`img img-${ratio} cover-fallback cover-${tone}`} role="img" aria-label={alt}>
+    <span class="cover-area">{label}</span>
+    {SITE.showPhotoTodo && <span class="cover-todo">圖片待補｜images/{base}.jpg</span>}
+  </div>
+)}

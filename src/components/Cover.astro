@@ -1,0 +1,19 @@
+---
+// 封面圖：有照片就放照片，沒有就放分區色塊（預覽時會標「封面待補」）
+import { coverOf } from '../data/images';
+import { areaByKey } from '../data/areas';
+import { SITE } from '../data/site';
+
+interface Props { area: string; slug: string; alt: string; size?: 'hero' | 'thumb'; eager?: boolean }
+const { area, slug, alt, size = 'thumb', eager = false } = Astro.props;
+const src = coverOf(area, slug);
+const a = areaByKey(area as any);
+---
+{src ? (
+  <img class={`cover cover-${size}`} src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+) : (
+  <div class={`cover cover-${size} cover-fallback cover-${area}`} role="img" aria-label={alt}>
+    <span class="cover-area">{a.name}</span>
+    {SITE.showPhotoTodo && <span class="cover-todo">封面待補｜images/{area}/{slug}/cover.jpg</span>}
+  </div>
+)}

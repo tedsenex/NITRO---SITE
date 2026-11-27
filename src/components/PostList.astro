@@ -1,0 +1,25 @@
+---
+// 文章列表：分區頁、首頁、相關文章共用（每篇都有縮圖）
+import type { CollectionEntry } from 'astro:content';
+import { areaByKey } from '../data/areas';
+import Cover from './Cover.astro';
+
+interface Props { items: CollectionEntry<'articles'>[]; showArea?: boolean; compact?: boolean }
+const { items, showArea = false, compact = false } = Astro.props;
+const day = (x: Date) => x.toISOString().slice(0, 10);
+---
+<ul class={`posts${compact ? ' posts-compact' : ''}`}>
+  {items.map((a) => (
+    <li>
+      <a class="post" href={`/${a.data.area}/${a.data.slug}/`}>
+        <Cover area={a.data.area} slug={a.data.slug} alt={a.data.title} />
+        <div class="post-body">
+          <span class="tag">{showArea || compact ? `${areaByKey(a.data.area).name}｜` : ''}更新於 {day(a.data.updated)}</span>
+          <h3>{a.data.title}</h3>
+          {!compact && <p>{a.data.answer}</p>}
+          <span class="more">看解答 →</span>
+        </div>
+      </a>
+    </li>
+  ))}
+</ul>

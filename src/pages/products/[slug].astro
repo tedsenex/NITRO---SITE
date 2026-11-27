@@ -1,0 +1,83 @@
+---
+
+import Img from '../../components/Img.astro';import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import { PRODUCTS, type Product } from '../../data/products';
+import { KITS } from '../../data/kits';
+import { areaByKey } from '../../data/areas';
+import { SITE, withUtm, fmt } from '../../data/site';
+import { product as productLd, faqPage, howTo } from '../../data/schema';
+
+export function getStaticPaths() {
+  return PRODUCTS.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+interface Props { p: Product }
+const { p } = Astro.props;
+const path = `/products/${p.slug}/`;
+const campaign = `product_${p.slug}`;
+const articles = (await getCollection('articles')).filter((a) => a.data.products.includes(p.code));
+const kits = KITS.filter((k) => k.items.includes(p.code));
+const schema = [productLd(Astro.site, p), howTo(`${p.name} 使用方法`, p.steps.map((s, i) => ({ name: `步驟 ${i + 1}`, text: s }))), faqPage(p.faq)];
+---
+<Base title={`${p.name}：怎麼用、適用哪裡`} description={`${p.short}。${p.summary}`.slice(0, 115)} schema={schema}
+  crumbs={[{ name: '首頁', path: '/' }, { name: '全部產品', path: '/products/' }, { name: p.name, path }]}
+  sticky={{ href: p.shopUrl, label: `買 ${p.code}`, campaign, content: 'product' }}>
+  <main class="wrap prose">
+    <p style="margin:18px 0 0"><span class="code" style="font-size:1rem">{p.code}</span>　<span class="note">{p.step === '清' ? '第一步：清' : '第二步：護'}｜{p.areas.map((a) => areaByKey(a).name).join('、')}</span></p>
+    <h1>{p.name}</h1>
+    <Img base={`products/${p.slug}`} alt={p.name} label={p.code} ratio="wide" eager />
+    <section class="answer"><span class="label">一句話</span><p>{p.short}。{p.summary}</p></section>
+
+    <aside class="kit">
+      <span class="eyebrow">官網售價</span>
+      <div class="price-row"><span class="price">{fmt(p.price)}</span>{p.gift && <span class="price-note">附贈：{p.gift}</span>}</div>
+      <div class="btn-row" style="margin-top:10px">
+        <a class="btn" href={withUtm(p.shopUrl, campaign, 'product_top')} data-cta="product_top" rel="noopener">到購物站看 {p.code}</a>
+        <span class="code-tip">第一次買輸入 <b>{SITE.newCustomerCode}</b> 有新客優惠</span>
+      </div>
+    </aside>
+
+    <h2>適用與不適用</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>可以用在</th><th>不要用在</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>{p.fits.join('、')}</td>
+            <td>{p.notFits.length ? p.notFits.join('、') : '無特別限制，先在不明顯處小面積試用'}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>使用方法</h2>
+    <ol class="steps">{p.steps.map((s) => <li>{s}</li>)}</ol>
+
+    <h2>注意事項</h2>
+    <ul>{p.cautions.map((c) => <li>{c}</li>)}</ul>
+
+    <Faq items={p.faq} />
+
+    {kits.length > 0 && (
+      <>
+        <h2>有包含 {p.code} 的組合</h2>
+        <div class="grid">
+          {kits.map((k) => (
+            <a class="card" href={`/kits/${k.slug}/`}><span class="code">組合</span><span class="t">{k.name}　{fmt(k.price)}</span><span class="d">{k.situation}</span></a>
+          ))}
+        </div>
+      </>
+    )}
+
+    {articles.length > 0 && (
+      <>
+        <h2>相關問題</h2>
+        <ul class="list-links">
+          {articles.map((a) => <li><a href={`/${a.data.area}/${a.data.slug}/`}>{a.data.title}</a></li>)}
+        </ul>
+      </>
+    )}
+    <p class="note" style="margin-top:28px">價格與贈品以購物站當下顯示為準。</p>
+  </main>
+</Base>

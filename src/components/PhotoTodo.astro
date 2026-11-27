@@ -1,0 +1,6 @@
+---
+import { SITE } from '../data/site';
+interface Props { text: string }
+const { text } = Astro.props;
+---
+{SITE.showPhotoTodo && <div class="photo-todo">實拍待補：{text}</div>}
