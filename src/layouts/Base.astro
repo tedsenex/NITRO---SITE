@@ -45,7 +45,10 @@ const lineHref = withUtm(SITE.links.line, sticky?.campaign ?? 'site', `${sticky?
     {ogImage && <meta property="og:image" content={ogImage} />}
     <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
     <meta name="theme-color" content="#ffffff" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <script type="application/ld+json" set:html={JSON.stringify(ld)} />
     {GA4 && (
@@ -67,7 +70,7 @@ const lineHref = withUtm(SITE.links.line, sticky?.campaign ?? 'site', `${sticky?
   <body>
     <header class="site-header">
       <div class="wrap-wide bar">
-        <a class="logo" href="/"><b>NITRO</b> 曬車男孩<span>保養問題解答</span></a>
+        <a class="logo" href="/" aria-label="NITRO 曬車男孩 首頁"><img src="/logo-nitro.png" alt="NITRO 曬車男孩" width="86" height="30" /><span>曬車男孩</span></a>
         <nav class="nav" aria-label="分區">
           {AREAS.map((a) => (
             <a href={`/${a.key}/`} aria-current={current === a.key ? 'page' : undefined}>{a.name}</a>
