@@ -1,0 +1,95 @@
+<!-- ============================================================
+     NITRO 曬車男孩 — 「依部位找」嵌入區塊
+     用法：把下面 <section class="nitro-areas"> ... </section>
+     （含它上方的 <style>）整段複製，貼到購物站首頁的「自訂 HTML」區塊即可。
+     連結與圖片都指向 https://nitro.tw，點了會到對應分區。
+     想在同分頁開啟就把每個 <a> 的 target="_blank" 拿掉。
+     ============================================================ -->
+
+<style>
+/* 所有樣式都限定在 .nitro-areas 之下，避免影響購物站既有 CSS */
+.nitro-areas{
+  --na-line:#e4e4ea; --na-text:#121214; --na-muted:#6a6a73;
+  --na-purple:#7b21e5; --na-lime:#c6f24c; --na-ink:#0a0a0a; --na-radius:14px;
+  font-family:'PingFang TC','Noto Sans TC','Microsoft JhengHei',system-ui,-apple-system,sans-serif;
+  color:var(--na-text); max-width:1080px; margin:0 auto; padding:8px 16px 24px;
+  box-sizing:border-box; -webkit-font-smoothing:antialiased;
+}
+.nitro-areas *{box-sizing:border-box;}
+.nitro-areas__head{display:flex; align-items:baseline; gap:12px; margin:0 0 16px;}
+.nitro-areas__head h2{font-size:1.35rem; font-weight:800; margin:0; letter-spacing:0; color:var(--na-text);}
+.nitro-areas__head span{font-size:.9rem; color:var(--na-muted);}
+.nitro-areas__grid{
+  display:grid; gap:14px;
+  grid-template-columns:repeat(auto-fill,minmax(190px,1fr));
+}
+.nitro-areas__card{
+  display:flex; flex-direction:column; background:#fff;
+  border:1px solid var(--na-line); border-radius:var(--na-radius);
+  padding:14px; text-decoration:none; color:var(--na-text);
+  transition:border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+}
+.nitro-areas__card:hover{
+  border-color:var(--na-purple); transform:translateY(-2px);
+  box-shadow:0 6px 18px rgba(123,33,229,.12);
+}
+.nitro-areas__thumb{
+  width:100%; aspect-ratio:16/9; object-fit:cover;
+  border-radius:10px; display:block; margin:0 0 10px; background:var(--na-line);
+}
+.nitro-areas__tag{
+  align-self:flex-start; background:var(--na-ink); color:var(--na-lime);
+  font-weight:800; font-size:.8rem; line-height:1.7; border-radius:999px; padding:0 10px;
+}
+.nitro-areas__t{font-weight:700; line-height:1.5; margin:8px 0 4px; color:var(--na-text);}
+.nitro-areas__d{color:var(--na-muted); font-size:.9rem; line-height:1.6; margin:0;}
+@media (prefers-reduced-motion:reduce){
+  .nitro-areas__card{transition:none;}
+  .nitro-areas__card:hover{transform:none;}
+}
+</style>
+
+<section class="nitro-areas" aria-label="依部位找保養解答">
+  <div class="nitro-areas__head">
+    <h2>依部位找保養解答</h2>
+    <span>點進去看做法 · nitro.tw</span>
+  </div>
+  <div class="nitro-areas__grid">
+
+    <a class="nitro-areas__card" href="https://nitro.tw/glass/?utm_source=shop&utm_medium=embed&utm_campaign=area-cards&utm_content=glass" target="_blank" rel="noopener">
+      <img class="nitro-areas__thumb" src="https://nitro.tw/images/areas/glass.jpg" alt="玻璃保養" loading="lazy" decoding="async" width="320" height="180">
+      <span class="nitro-areas__tag">玻璃</span>
+      <span class="nitro-areas__t">油膜、水痕、雨天看不清</span>
+      <p class="nitro-areas__d">雨天看不清，九成是擋風玻璃上的油膜。</p>
+    </a>
+
+    <a class="nitro-areas__card" href="https://nitro.tw/interior/?utm_source=shop&utm_medium=embed&utm_campaign=area-cards&utm_content=interior" target="_blank" rel="noopener">
+      <img class="nitro-areas__thumb" src="https://nitro.tw/images/areas/interior.jpg" alt="內裝清潔" loading="lazy" decoding="async" width="320" height="180">
+      <span class="nitro-areas__tag">內裝</span>
+      <span class="nitro-areas__t">皮椅、中控台、座椅髒汙</span>
+      <p class="nitro-areas__d">內裝保養只有兩步：先用中性清潔劑把髒汙帶走，再用鍍膜護住皮革與塑料。</p>
+    </a>
+
+    <a class="nitro-areas__card" href="https://nitro.tw/trim/?utm_source=shop&utm_medium=embed&utm_campaign=area-cards&utm_content=trim" target="_blank" rel="noopener">
+      <img class="nitro-areas__thumb" src="https://nitro.tw/images/areas/trim.jpg" alt="塑料飾條保養" loading="lazy" decoding="async" width="320" height="180">
+      <span class="nitro-areas__tag">塑料飾條</span>
+      <span class="nitro-areas__t">保桿、飾條、後視鏡殼發白</span>
+      <p class="nitro-areas__d">車外黑色塑料發白，是日曬讓表面老化變乾。</p>
+    </a>
+
+    <a class="nitro-areas__card" href="https://nitro.tw/wheels/?utm_source=shop&utm_medium=embed&utm_campaign=area-cards&utm_content=wheels" target="_blank" rel="noopener">
+      <img class="nitro-areas__thumb" src="https://nitro.tw/images/areas/wheels.jpg" alt="輪胎輪圈保養" loading="lazy" decoding="async" width="320" height="180">
+      <span class="nitro-areas__tag">輪胎輪圈</span>
+      <span class="nitro-areas__t">輪胎變色、輪圈黑汙、煞車粉</span>
+      <p class="nitro-areas__d">輪圈的黑汙大多是煞車粉，輪胎變咖啡色是橡膠老化與髒汙。</p>
+    </a>
+
+    <a class="nitro-areas__card" href="https://nitro.tw/paint/?utm_source=shop&utm_medium=embed&utm_campaign=area-cards&utm_content=paint" target="_blank" rel="noopener">
+      <img class="nitro-areas__thumb" src="https://nitro.tw/images/areas/paint.jpg" alt="外觀漆面保養" loading="lazy" decoding="async" width="320" height="180">
+      <span class="nitro-areas__tag">外觀漆面</span>
+      <span class="nitro-areas__t">柏油、鐵粉、水痕、光澤</span>
+      <p class="nitro-areas__d">漆面問題先分清楚是「髒」還是「沒保護」。</p>
+    </a>
+
+  </div>
+</section>
