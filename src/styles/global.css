@@ -160,7 +160,7 @@ th { color: var(--muted); font-weight: 600; white-space: nowrap; background: var
 
 /* 作者框 */
 .author { display: flex; gap: 14px; align-items: flex-start; background: var(--surface); border-radius: var(--radius); padding: 18px; margin: 36px 0; }
-.author .avatar { flex: 0 0 48px; height: 48px; border-radius: 50%; background: var(--ink); display: grid; place-items: center; font-weight: 800; color: var(--lime); }
+.author .avatar { flex: 0 0 48px; width: 48px; height: 48px; border-radius: 50%; object-fit: cover; background: var(--ink); display: grid; place-items: center; font-weight: 800; color: var(--lime); }
 .author p { margin: 0 0 8px; font-size: 0.95rem; }
 
 /* Hero */

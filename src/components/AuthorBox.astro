@@ -4,7 +4,7 @@ interface Props { campaign: string; content: string }
 const { campaign, content } = Astro.props;
 ---
 <section class="author" aria-label="作者">
-  <div class="avatar" aria-hidden="true">N</div>
+  <img class="avatar" src="/author.webp" alt="" width="48" height="48" loading="lazy" decoding="async" />
   <div>
     <p><strong>{SITE.author}</strong>｜NITRO 曬車男孩</p>
     <p>每天在處理車主的保養問題。這裡寫的做法，都是自家產品實際在用、客服每天被問的那幾題。</p>
