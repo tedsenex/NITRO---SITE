@@ -1,55 +1,43 @@
-<!-- ============================================================
-     NITRO 曬車男孩 — 「依部位找」嵌入區塊
-     用法：把下面 <section class="nitro-areas"> ... </section>
-     （含它上方的 <style>）整段複製，貼到購物站首頁的「自訂 HTML」區塊即可。
-     連結與圖片都指向 https://nitro.tw，點了會到對應分區。
-     想在同分頁開啟就把每個 <a> 的 target="_blank" 拿掉。
-     ============================================================ -->
-
 <style>
-/* 所有樣式都限定在 .nitro-areas 之下，避免影響購物站既有 CSS */
 .nitro-areas{
-  --na-line:#e4e4ea; --na-text:#121214; --na-muted:#6a6a73;
-  --na-purple:#7b21e5; --na-lime:#c6f24c; --na-ink:#0a0a0a; --na-radius:14px;
+  --na-line:#e4e4ea; --na-text:#121214; --na-body:#2b2b30; --na-muted:#6a6a73;
+  --na-purple:#7b21e5; --na-purple-dark:#5f14b8; --na-lime:#c6f24c; --na-ink:#0a0a0a; --na-radius:14px;
   font-family:'PingFang TC','Noto Sans TC','Microsoft JhengHei',system-ui,-apple-system,sans-serif;
-  color:var(--na-text); max-width:1080px; margin:0 auto; padding:8px 16px 24px;
+  color:var(--na-text); max-width:1080px; margin:0 auto; padding:16px;
   box-sizing:border-box; -webkit-font-smoothing:antialiased;
 }
 .nitro-areas *{box-sizing:border-box;}
+.nitro-areas__hero{padding:8px 0 28px;}
+.nitro-areas__hero h1{font-size:clamp(2rem,6vw,3.1rem); line-height:1.2; margin:0 0 14px; font-weight:800; color:var(--na-text);}
+.nitro-areas__hero h1 em{font-style:normal; background:linear-gradient(transparent 62%, var(--na-lime) 62%);}
+.nitro-areas__hero p{font-size:1.1rem; line-height:1.6; max-width:640px; margin:0 0 18px; color:var(--na-body);}
+.nitro-areas__btn{display:inline-block; background:var(--na-purple); color:#fff; font-weight:800; text-decoration:none; padding:12px 22px; border-radius:999px; font-size:1rem;}
+.nitro-areas__btn:hover{background:var(--na-purple-dark);}
 .nitro-areas__head{display:flex; align-items:baseline; gap:12px; margin:0 0 16px;}
 .nitro-areas__head h2{font-size:1.35rem; font-weight:800; margin:0; letter-spacing:0; color:var(--na-text);}
 .nitro-areas__head span{font-size:.9rem; color:var(--na-muted);}
-.nitro-areas__grid{
-  display:grid; gap:14px;
-  grid-template-columns:repeat(auto-fill,minmax(190px,1fr));
-}
+.nitro-areas__grid{display:grid; gap:14px; grid-template-columns:repeat(auto-fill,minmax(190px,1fr));}
 .nitro-areas__card{
   display:flex; flex-direction:column; background:#fff;
   border:1px solid var(--na-line); border-radius:var(--na-radius);
   padding:14px; text-decoration:none; color:var(--na-text);
   transition:border-color .15s ease, transform .15s ease, box-shadow .15s ease;
 }
-.nitro-areas__card:hover{
-  border-color:var(--na-purple); transform:translateY(-2px);
-  box-shadow:0 6px 18px rgba(123,33,229,.12);
-}
-.nitro-areas__thumb{
-  width:100%; aspect-ratio:16/9; object-fit:cover;
-  border-radius:10px; display:block; margin:0 0 10px; background:var(--na-line);
-}
-.nitro-areas__tag{
-  align-self:flex-start; background:var(--na-ink); color:var(--na-lime);
-  font-weight:800; font-size:.8rem; line-height:1.7; border-radius:999px; padding:0 10px;
-}
+.nitro-areas__card:hover{border-color:var(--na-purple); transform:translateY(-2px); box-shadow:0 6px 18px rgba(123,33,229,.12);}
+.nitro-areas__thumb{width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; display:block; margin:0 0 10px; background:var(--na-line);}
+.nitro-areas__tag{align-self:flex-start; background:var(--na-ink); color:var(--na-lime); font-weight:800; font-size:.8rem; line-height:1.7; border-radius:999px; padding:0 10px;}
 .nitro-areas__t{font-weight:700; line-height:1.5; margin:8px 0 4px; color:var(--na-text);}
 .nitro-areas__d{color:var(--na-muted); font-size:.9rem; line-height:1.6; margin:0;}
-@media (prefers-reduced-motion:reduce){
-  .nitro-areas__card{transition:none;}
-  .nitro-areas__card:hover{transform:none;}
-}
+@media (prefers-reduced-motion:reduce){.nitro-areas__card{transition:none;} .nitro-areas__card:hover{transform:none;}}
 </style>
 
-<section class="nitro-areas" aria-label="依部位找保養解答">
+<section class="nitro-areas" aria-label="NITRO 曬車男孩保養解答">
+  <div class="nitro-areas__hero">
+    <h1>車子的疑難雜症。<br><em>我們用心為您解答，輕鬆幫您處理。</em></h1>
+    <p>雨天看不清、皮椅變硬、保桿發白、輪胎變色。一般車主最常遇到的保養問題，曬車男孩主理人一題一題寫清楚：為什麼、怎麼做、要準備什麼。</p>
+    <a class="nitro-areas__btn" href="https://nitro.tw/?utm_source=shop&utm_medium=embed&utm_campaign=area-cards&utm_content=hero-cta" target="_blank" rel="noopener">找我的問題</a>
+  </div>
+
   <div class="nitro-areas__head">
     <h2>依部位找保養解答</h2>
     <span>點進去看做法 · nitro.tw</span>
