@@ -7,8 +7,8 @@ code: "luopi"
 answer: "Alcantara 或麂皮變扁變亮，大多是手汗和油脂把絨毛壓平。日常用軟刷或吸塵器除塵；要清潔時，把內裝清潔劑用起泡瓶打成泡沫，用軟刷輕刷，再用微濕的布帶走，乾了以後順著同一方向把絨毛刷起來。"
 buy: "#3"
 products: ["#3"]
-published: 2026-11-20
-updated: 2026-11-20
+published: 2026-10-22
+updated: 2026-10-22
 keypoints:
   - "Alcantara 是什麼、跟真麂皮差在哪"
   - "變扁、變亮、變硬的原因"

@@ -7,8 +7,8 @@ code: "fangxiangpan"
 answer: "方向盤黏黏的，是手汗、皮脂、護手霜一層層堆在表面。用中性內裝清潔劑噴在布上，整圈擦一遍，紋路用軟刷刷，再換乾布擦掉殘留；皮革方向盤清完上一層皮革鍍膜，比較不容易再黏。"
 kit: "interior-care"
 products: ["#3", "#H"]
-published: 2026-11-20
-updated: 2026-11-20
+published: 2026-11-21
+updated: 2026-11-21
 keypoints:
   - "方向盤為什麼會黏、變亮、變色"
   - "皮革、塑料、麂皮方向盤的清潔差別"
