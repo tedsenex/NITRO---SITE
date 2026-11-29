@@ -138,15 +138,6 @@ const crumbs = [
         </>
       )}
 
-      {d.sources.length > 0 && (
-        <>
-          <h2>參考資料</h2>
-          <ul class="note">
-            {d.sources.map((src) => <li><a href={src.url} rel="noopener nofollow">{src.title}</a></li>)}
-          </ul>
-        </>
-      )}
-
       <AuthorBox campaign={d.area} content={d.code} />
     </article>
   </main>
