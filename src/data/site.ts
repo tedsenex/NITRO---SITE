@@ -8,11 +8,12 @@ export const SITE = {
   description:
     '一般車主會遇到的洗車、玻璃、內裝、塑料、輪胎保養問題，第一句就給答案。由 NITRO 曬車男孩主理人整理，台灣製造的車用保養品牌。',
   company: 'Senex Co., Ltd.',
-  email: 'auto@nitro.tw',
   author: '曬車男孩主理人',
   locale: 'zh-TW',
   // 新客折扣碼：運營表若更新請同步改這裡（只顯示在產品卡，不放標題與答案框）
+  // 條件來源：品牌運營資料「優惠組合ING」2026-11（新客首購，滿 $950 折 $100）
   newCustomerCode: 'N95',
+  newCustomerOffer: '滿 $950 折 $100',
   // 預覽版顯示「實拍待補」框；正式上線前設 SHOW_PHOTO_TODO=false 建置
   showPhotoTodo: (import.meta.env.SHOW_PHOTO_TODO ?? 'true') !== 'false',
   links: {

@@ -20,7 +20,7 @@ const href = withUtm(p.shopUrl, campaign, content);
   </div>
   <div class="btn-row" style="margin-top:12px">
     <a class="btn" href={href} data-cta={content} rel="noopener">看 {p.code} {p.name.replace(/^進擊#\w+\s*/, '').split(' ')[0]}</a>
-    <span class="code-tip">第一次買輸入 <b>{SITE.newCustomerCode}</b> 有新客優惠</span>
+    <span class="code-tip">新客第一次買，輸入 <b>{SITE.newCustomerCode}</b>（{SITE.newCustomerOffer}）</span>
   </div>
   <p class="note" style="margin:10px 0 0"><a href={`/products/${p.slug}/`}>看完整用法與注意事項</a></p>
 </aside>

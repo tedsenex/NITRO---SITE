@@ -106,7 +106,7 @@ const lineHref = withUtm(SITE.links.line, sticky?.campaign ?? 'site', `${sticky?
         <div>
           <strong>NITRO 曬車男孩</strong>
           <p style="margin:6px 0 0;max-width:320px">台灣製造的車用保養品牌。你儘管懶，剩下交給我們。</p>
-          <p style="margin:6px 0 0">{SITE.company}｜<a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+          <p style="margin:6px 0 0">{SITE.company}｜<a href={withUtm(SITE.links.line, 'site', 'footer_line')} data-cta="footer_line">LINE 官方帳號</a></p>
         </div>
         <div>
           <strong>問題分區</strong>

@@ -13,9 +13,8 @@ export function organization(site?: URL) {
     alternateName: ['NITRO', '曬車男孩', SITE.company],
     url: abs(site, '/'),
     logo: abs(site, '/logo-512.png'),
-    email: SITE.email,
     description: '台灣製造的車用保養品牌，主打清→護兩步、5 分鐘完成的懶人保養。',
-    sameAs: [SITE.links.instagram, SITE.links.shopee, SITE.links.shop],
+    sameAs: [SITE.links.instagram, SITE.links.shopee, SITE.links.shop, SITE.links.line],
   };
 }
 

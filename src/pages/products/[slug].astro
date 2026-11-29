@@ -34,7 +34,7 @@ const schema = [productLd(Astro.site, p), howTo(`${p.name} 使用方法`, p.step
       <div class="price-row"><span class="price">{fmt(p.price)}</span>{p.gift && <span class="price-note">附贈：{p.gift}</span>}</div>
       <div class="btn-row" style="margin-top:10px">
         <a class="btn" href={withUtm(p.shopUrl, campaign, 'product_top')} data-cta="product_top" rel="noopener">到購物站看 {p.code}</a>
-        <span class="code-tip">第一次買輸入 <b>{SITE.newCustomerCode}</b> 有新客優惠</span>
+        <span class="code-tip">新客第一次買，輸入 <b>{SITE.newCustomerCode}</b>（{SITE.newCustomerOffer}）</span>
       </div>
     </aside>
 
